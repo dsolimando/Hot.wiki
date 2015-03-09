@@ -24,8 +24,8 @@ In dev mode, just modifying and saving a show script is enough to modify your ap
 
 ## Single Threaded
 
-Show code is executed by the **same and unique thread** meaning you don't have to take special care of data corruption. Your code must not be synchronised.
+Show code is executed by the **same and unique thread** meaning you don't have to worry about data corruption. Your code must not be synchronised.
 
 A Hot app can obviously be composed of multiple shows. Each show is associated with a single thread. So you capitalize on your multi-core CPU Hardware.
 
-A mentioned early, blocking code can be delayed to a special thread pool with the help of the `show.blocking` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
+A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
