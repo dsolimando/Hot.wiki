@@ -1,1 +1,20 @@
 Welcome to the Hot wiki!
+
+Hot is a polyglot reactive web framework for the JVM. It lets you develop any kind of server app in a reactive way in the three currently supported languages Groovy, Javascript and Python.
+
+The kind of applications are
+* REST (micro) services
+* Modern Web applications
+* Web sites
+* scheduled tasks
+
+Hot provide simple api's for dealing with databases (SQL/NOSQL), security and external HTTP api's.
+
+An app developed with Hot has the following characteristics:
+* coded with a dynamic language
+* Maps/Dictionaries are central
+* code is **non blocking**
+* provided apis's massively use deferred objects
+
+
+The entry point for developing a Hot app is the `hot`command bundled with the framework. this command let you create an app project and configure it.
