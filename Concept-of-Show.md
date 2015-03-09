@@ -13,6 +13,6 @@ A show can do multiple things like
 Like a browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
 * `show.rest()` lets you create a **REST endpoint**
 * `show.websocket()`lets you create a **web socket** endpoint
-* `show.db`expose a Database object that lets you querying configured databases
+* `show.db`expose a object that lets you querying configured databases
 * `show.eventbus` exposes an **event bus** for cross-show communication
 * `show.http` exposes JQuery like **HTTP client**  
