@@ -6,6 +6,7 @@ The kind of applications are
 * REST (micro) services
 * Modern Web applications
 * Web sites
+* Integrations apps
 * scheduled tasks
 
 Hot provide simple api's for dealing with databases (SQL/NOSQL), security and external HTTP api's.
