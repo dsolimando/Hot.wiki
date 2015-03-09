@@ -13,10 +13,10 @@ A show can do multiple things like
 Like any browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
 * `show.rest` object let you create a **REST endpoint**
 * `show.websocket` object let you create a **web socket** endpoint
-* `show.blocking()` let you run **blocking code** in a dedicated thread pool
 * `show.db`expose a object that lets you querying configured databases
 * `show.eventbus` exposes an **event bus** for cross-show communication
 * `show.http` exposes JQuery like **HTTP client**
+* `show.blocking()` let you run **blocking code** in a dedicated thread pool
 * `show.setTimeout()` let you run a code snippet later
 * `show.setInterval()` let you run a code snippet repeatedly
 
@@ -28,4 +28,4 @@ Show code is executed by the **same and unique thread** meaning you don't have t
 
 A Hot app can obviously be composed of multiple shows. Each show is associated with a single thread. So you capitalize on your multi-core CPU Hardware.
 
-A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
+A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking()` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
