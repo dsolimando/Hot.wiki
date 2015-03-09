@@ -11,12 +11,14 @@ A show can do multiple things like
 ##`show` variable
 
 Like any browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
-* `show.rest()` let you create a **REST endpoint**
-* `show.websocket()` let you create a **web socket** endpoint
+* `show.rest` object let you create a **REST endpoint**
+* `show.websocket` object let you create a **web socket** endpoint
 * `show.blocking()` let you run **blocking code** in a dedicated thread pool
 * `show.db`expose a object that lets you querying configured databases
 * `show.eventbus` exposes an **event bus** for cross-show communication
-* `show.http` exposes JQuery like **HTTP client**  
+* `show.http` exposes JQuery like **HTTP client**
+* `show.setTimeout()` let you run a code snippet later
+* `show.setInterval()` let you run a code snippet repeatedly
 
 In dev mode, just modifying and saving a show script is enough to modify your app. No server restart is needed.
 
