@@ -1,6 +1,6 @@
 Welcome to the Hot wiki!
 
-Hot is a polyglot reactive web framework for the JVM. It lets you develop any kind of server app in a reactive way in the three currently supported languages Groovy, Javascript and Python.
+Hot is a **polyglot** **reactive** web framework for the JVM. It lets you develop any kind of server app in a reactive way in the three currently supported languages **Groovy**, **Javascript** and **Python**.
 
 The kind of applications are
 * REST (micro) services
