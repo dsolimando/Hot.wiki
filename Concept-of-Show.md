@@ -8,7 +8,7 @@ A show can do multiple things like
 * exposing **Web Sockets**
 * running scheduled or delayed tasks
 
-##show variable
+##`show` variable
 
 Like a browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
 * `show.rest()` let you create a **REST endpoint**
