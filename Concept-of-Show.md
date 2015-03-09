@@ -10,7 +10,7 @@ A show can do multiple things like
 
 ##`show` variable
 
-Like a browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
+Like any browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
 * `show.rest()` let you create a **REST endpoint**
 * `show.websocket()` let you create a **web socket** endpoint
 * `show.blocking()` let you run **blocking code** in a dedicated thread pool
