@@ -1,1 +1,1 @@
-*<https://github.com/dsolimando/Hot/wiki>
+*[Home](https://github.com/dsolimando/Hot/wiki)
