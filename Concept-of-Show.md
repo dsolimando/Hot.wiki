@@ -17,3 +17,13 @@ Like a browser app having the `window` var, a show has the `show` variable that 
 * `show.db`expose a object that lets you querying configured databases
 * `show.eventbus` exposes an **event bus** for cross-show communication
 * `show.http` exposes JQuery like **HTTP client**  
+
+In dev mode, just modifying and saving a show script is enough to modify your app. No server restart is needed.
+
+## Single Threaded
+
+Show code is executed by the **same and unique thread** meaning you don't have to take special care of data corruption. Your code must not be synchronised.
+
+A Hot app can obviously be composed of multiple shows. Each show is associated with a single thread. So you capitalize on your multi-core CPU Hardware.
+
+A mentioned early, blocking code can be delayed to a special thread pool with the help of the `show.blocking` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
