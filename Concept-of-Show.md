@@ -1,4 +1,4 @@
-A show is an **execution unit**. Like a browser tab, each show is **single threaded** meaning code insight cannot be blocking. Show code is a script file with one of the following extensions:
+A show is the Hot **package of code**. Like a browser tab, each show is **single threaded** meaning code inside cannot be blocking. Show code is a script file with one of the following extensions:
 * `.show.groovy` for a groovy show
 * `.show.js` for a javascript show
 * `.show.py` for a python show 
@@ -10,22 +10,28 @@ A show can do multiple things like
 
 ##`show` variable
 
-Like any browser app having the `window` var, a show has the `show` variable that exposes framework functionalities to the developper
-* `show.rest` object let you create a **REST endpoint**
-* `show.websocket` object let you create a **web socket** endpoint
-* `show.db`expose a object that lets you querying configured databases
+Like any browser app having the global `window` var, a show has the `show` variable that exposes framework functionalities to the developper
+* `show.rest` object for creating **REST endpoints**
+* `show.websocket` object for creating **web sockets**
+* `show.db` map of objects for querying pre-configured databases
 * `show.eventbus` exposes an **event bus** for cross-show communication
 * `show.http` exposes JQuery like **HTTP client**
 * `show.blocking()` let you run **blocking code** in a dedicated thread pool
 * `show.setTimeout()` let you run a code snippet later
 * `show.setInterval()` let you run a code snippet repeatedly
 
-In dev mode, just modifying and saving a show script is enough to modify your app. No server restart is needed.
-
 ## Single Threaded
 
-Show code is executed by the **same and unique thread** meaning you don't have to worry about data corruption and thread synchronization.
+Each show is executed by the **same and unique thread** meaning you don't have to worry about data corruption and thread synchronization.
 
 Hot apps can obviously be composed of multiple shows. Each show is associated with a single thread. So you capitalize on your multi-core CPU Hardware.
 
 A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking()` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
+
+## Deferred
+
+Shows being single threaded, Hot API are non blocking. When a call is done, you receive a JQuery like **deferred** object. Deferred objects are useful because they avoid callback hell specific to async programming.
+
+## Closures
+
+dsdsd
