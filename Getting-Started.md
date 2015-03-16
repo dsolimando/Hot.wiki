@@ -16,4 +16,10 @@ To create a project just enter the following command
 
     hot create -n myproject
 
+You now have a folder called ``my project``with the following directory structure:
 
+    -myproject
+    |
+     \
+      -www
+      -shows
