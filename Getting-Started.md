@@ -22,4 +22,16 @@ You now have a folder called ``my project``with the following directory structur
     |\-www
     |\-shows
 
+to start your app, just tap
+
+     hot run
+
+open you preferred web browser and go to ``http://locahost:8080``
+
 ### The ``www`` directory
+
+the ``www``directory is where you can put all your static web resources and assets. Each asset is exposed by the Hot web server.
+
+### The ``show`` directory
+
+This folder is where you put the ``show``scripts 
