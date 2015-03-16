@@ -19,3 +19,5 @@ An app developed with Hot has the following characteristics:
 
 
 The entry point for developing a Hot app is the `hot`command bundled with the framework. this command let you create an app project and configure it.
+
+Hot applications can be run as a standalone package or in any JEE7 compatible application server.
