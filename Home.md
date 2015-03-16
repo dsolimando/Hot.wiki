@@ -15,7 +15,7 @@ An app developed with Hot has the following characteristics:
 * coded with a dynamic language
 * Maps/Dictionaries are central
 * code is **non blocking**
-* provided apis's massively use deferred objects
+* exposed apis's massively use deferred objects
 
 
 The entry point for developing a Hot app is the `hot`command bundled with the framework. this command let you create an app project and configure it.
