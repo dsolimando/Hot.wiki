@@ -34,4 +34,4 @@ the ``www``directory is where you can put all your static web resources and asse
 
 ### The ``show`` directory
 
-This folder is where you put the ``show``scripts (see [here](https://github.com/dsolimando/Hot/wiki/Concept-of-Show)
+This folder is where you put the ``show``scripts (see [here](https://github.com/dsolimando/Hot/wiki/Concept-of-Show))
