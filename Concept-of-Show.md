@@ -24,7 +24,7 @@ Like any browser app having the global `window` var, a show has the `show` varia
 
 Each show is executed by the **same and unique thread** meaning you don't have to worry about data corruption and thread synchronization.
 
-Hot apps can obviously be composed of multiple shows. Each show is associated with a single thread. So you capitalize on your multi-core CPU Hardware.
+Hot apps can obviously be composed of multiple shows. Each show is associated with a single thread. So shows scale naturally on your multi-core CPU Hardware.
 
 A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking()` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
 
