@@ -30,8 +30,12 @@ A mentioned early, blocking code can be delegated to a special thread pool with 
 
 ## Deferred
 
-Shows being single threaded, Hot API are non blocking. When a call is done, you receive a JQuery like **deferred** object. Deferred objects are useful because they avoid callback hell specific to async programming.
+Shows being single threaded, Hot API are non blocking. Hot api call return a JQuery like **deferred** object. Deferred objects are useful because they avoid callback hell specific to async programming.
 
 ## Closures
 
-dsdsd
+Closures are a central concept of Hot applications and are implemented by the framework supported languages. Each code executed asynchronously is implemented as a closure.
+* deferred resolving functions
+* api success and error callbacks
+* eventbus event callbacks
+* delayed and repeating tasks
