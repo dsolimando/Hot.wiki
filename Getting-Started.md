@@ -4,4 +4,4 @@ To start programming with Hot, just follow these steps:
 
 1. Download the Hot distribution here
 1. Untar it somewhere on your hard drive
-1. Add the following entry to your home bash ``.profile`` ``</path/to/hot/distribution>/bin``
+1. Add the following entry to your``.profile`` file ``</path/to/hot/distribution>/bin``
