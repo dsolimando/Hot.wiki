@@ -21,3 +21,5 @@ You now have a folder called ``my project``with the following directory structur
     +myproject
     |\-www
     |\-shows
+
+### The ``www`` directory
