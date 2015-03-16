@@ -9,7 +9,7 @@ To start programming with Hot, just follow these steps:
 
 Now you are ready to start you first Hot project
 
-$$ Creating a project
+## Creating a project
 
 To create a project just enter the following command
 
