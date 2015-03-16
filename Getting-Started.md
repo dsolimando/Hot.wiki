@@ -1,0 +1,1 @@
+The starting point of any Hot application is the ``hot`` command line tool provided in the Hot binary distribution.
