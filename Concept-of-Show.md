@@ -34,7 +34,7 @@ Shows being single threaded, Hot API's are non blocking. Each api call return a 
 
 ## Closures
 
-Closures are a central concept of Hot applications and are supported by all languages supported by the framework. Each code executed asynchronously is implemented as a closure.
+Closures are a central concept of Hot applications and are supported by all languages supported by the framework. Code snippets executed asynchronously are written inside a closure.
 * deferred resolving functions
 * api success and error callbacks
 * eventbus event callbacks
