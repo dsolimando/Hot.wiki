@@ -8,6 +8,19 @@ In a ``show``, this object is accessible directly as the ``rest``variable. It le
 
 Groovy example:
 
-    show.get("/books").then {
-        'GET response'
+    rest.get("/hello").then { request ->
+        'GET response from Groovy'
     } 
+
+Javascript example:
+
+    rest.get('/hello').then(function(request) {
+         return 'GET response from JS'
+    })
+
+Python example:
+
+    def handleHello(request):
+        return 'GET response from Python'
+
+    rest.get('/hello').then(handleHello)
