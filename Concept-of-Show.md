@@ -30,7 +30,7 @@ A mentioned early, blocking code can be delegated to a special thread pool with 
 
 ## Deferred
 
-Shows being single threaded, Hot API are non blocking. Hot api call return a JQuery like **deferred** object. Deferred objects are useful because they avoid callback hell specific to async programming.
+Shows being single threaded, Hot API's are non blocking. Each api call return a JQuery like **deferred** object. Deferred objects are useful because they avoid callback hell specific to async programming.
 
 ## Closures
 
