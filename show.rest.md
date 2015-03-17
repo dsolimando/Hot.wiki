@@ -4,8 +4,10 @@ In a ``show``, this object is accessible directly as the ``rest``variable. It le
 
 ### ``GET`` method
 
-``show.get(path)`` Allow the creation of a ``GET`` method. It takes the URL path as parameter.
+``show.get(path)`` Allow the creation of ``GET`` methods. It takes the URL path as parameter. It returns a rest object. This object has a ``then``method that take a closure as parameter. This closure contains the code that handle the corresponding HTTP request.
 
-Ex:
+Groovy example:
 
-    show.get("/books")
+    show.get("/books").then {
+        'GET response'
+    } 
