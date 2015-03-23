@@ -2,7 +2,7 @@
 
 In a ``show``, this object is accessible directly as the ``rest``variable. It let you create [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) HTTP endpoints.
 
-### ``GET``/``POST``/``PUT``/``DELETE`` method
+### ``GET``/``POST``/``PUT``/``DELETE`` methods
 
 The ``rest`` object allow the creation of the main REST methods via the ``get``,``post``,``put`` and ``delete`` methods. they take the URL path as parameter. It returns an object having a ``then``method that takes a closure as parameter. This closure contains the code that handle the corresponding HTTP request.
 
