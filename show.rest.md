@@ -2,48 +2,31 @@
 
 In a ``show``, this object is accessible directly as the ``rest``variable. It let you create [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) HTTP endpoints.
 
-### ``GET`` method
+### ``GET``/``POST``/``PUT``/``DELETE`` method
 
-``show.get(path)`` allow the creation of ``GET`` methods. It takes the URL path as parameter. It returns a rest object. This object has a ``then``method that takes a closure as parameter. This closure contains the code that handle the corresponding HTTP request.
+The ``rest`` object allow the creation of the main REST methods via the ``get``,``post``,``put`` and ``delete`` methods. they take the URL path as parameter. It returns an object having a ``then``method that takes a closure as parameter. This closure contains the code that handle the corresponding HTTP request.
 
-Groovy example:
+Groovy ``GET`` example:
 
     rest.get("/hello").then { request ->
         'GET response from Groovy'
     } 
 
-Javascript example:
-
-    rest.get('/hello').then(function(request) {
-         return 'GET response from JS'
-    })
-
-Python example:
-
-    def handleHello(request):
-        return 'GET response from Python'
-
-    rest.get('/hello').then(handleHello)
-
-### ``POST`` method
-
-``show.post(path)`` allow the creation of ``POST`` methods. It takes the URL path as parameter. It returns a rest object. This object has a ``then``method that takes a closure as parameter. This closure contains the code that handle the corresponding HTTP request.
-
-Groovy example:
-
-    rest.post("/pet").then { request ->
-        'POST response from Groovy'
-    } 
-
-Javascript example:
+Javascript ``POST`` example:
 
     rest.post('/pet').then(function(request) {
          return 'POST response from JS'
     })
 
-Python example:
+Python ``PUT`` example:
 
     def handleHello(request):
-        return 'POST response from Python'
+        return 'PUT response from Python'
 
-    rest.post('/pet').then(handleHello)
+    rest.put('/pet').then(handleHello)
+
+Groovy ``DELETE`` example:
+
+    rest.get("/pet").then { request ->
+        'DELETE response from Groovy'
+    } 
