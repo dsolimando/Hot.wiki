@@ -32,3 +32,14 @@ Groovy ``DELETE`` example:
     rest.get("/pet").then { request ->
         'DELETE response from Groovy'
     } 
+
+### the ``request``object
+
+In each case, the closure handling the HTTP request receive a ``request``object as single argument.
+
+This object has the following fields:
+
+** ``headers``
+** ``pathParams``
+** ``requestParams``
+** ``requestBody``
