@@ -39,7 +39,7 @@ In each case, the closure handling the HTTP request receive a ``request``object 
 
 This object has the following fields:
 
-** ``headers``
-** ``pathParams``
-** ``requestParams``
-** ``requestBody``
+* ``headers``
+* ``pathParams``
+* ``requestParams``
+* ``requestBody``
