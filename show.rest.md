@@ -35,7 +35,7 @@ Groovy ``DELETE`` example:
 
 ### The ``request``object
 
-The closure handling the HTTP request receives a ``request``object as single argument.
+The closure handling the HTTP request receives a ``request``object as only argument.
 
 This object has the following fields:
 
