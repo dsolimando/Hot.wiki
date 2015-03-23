@@ -4,7 +4,7 @@ In a ``show``, this object is accessible directly as the ``rest``variable. It le
 
 ### ``GET``/``POST``/``PUT``/``DELETE`` methods
 
-The ``rest`` object allow the creation of the main REST methods via his ``get``,``post``,``put`` and ``delete`` methods. They all take one or more URL paths as arguments. the ``rest`` object is returned back and his ``then``method is called. This method takes a closure as only argument. The closure code handle the corresponding HTTP request.
+The ``rest`` object allow the creation of the principal REST methods via his ``get``,``post``,``put`` and ``delete`` methods. They all take one or more URL paths as arguments. the ``rest`` object is returned back and his ``then``method is called. This method takes a closure as only argument. The closure code handle the corresponding HTTP request.
 
 Groovy ``GET`` example:
 
