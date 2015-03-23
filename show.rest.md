@@ -33,7 +33,7 @@ Groovy ``DELETE`` example:
         'DELETE response from Groovy'
     } 
 
-### the ``request``object
+### The ``request``object
 
 The closure handling the HTTP request receives a ``request``object as single argument.
 
