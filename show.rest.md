@@ -29,7 +29,7 @@ Python ``PUT`` example:
 
 Groovy ``DELETE`` example:
 
-    rest.get("/pet").then { request ->
+    rest.delete("/pet").then { request ->
         'DELETE response from Groovy'
     } 
 
