@@ -33,9 +33,9 @@ Groovy ``DELETE`` example:
         'DELETE response from Groovy'
     } 
 
-### The ``request``object
+### The ``then`` method
 
-The closure handling the HTTP request receives a ``request``object as only argument.
+The closure handling the HTTP request is the only argument passed to the ``then`` method. This closure receives a ``request``object as only argument.
 
 This object has the following fields:
 
@@ -43,3 +43,9 @@ This object has the following fields:
 * ``pathParams`` a map containing substitution variables from the URL
 * ``requestParams`` a map containing URL parameters sent by the client
 * ``requestBody`` a byte array containing the request body
+
+#### ``request.headers``
+
+Depending of the language used Groovy, Javascript or Python, the headers field of the request can be respectively a ``Map`` an ``object`` or a ``dictionary``. 
+
+It contains the HTTP headers sent by the client.
