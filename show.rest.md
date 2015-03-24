@@ -4,7 +4,7 @@ In a ``show``, this object is accessible directly as the ``rest``variable. It le
 
 ### ``GET``/``POST``/``PUT``/``DELETE`` methods
 
-The ``rest`` object allow the creation of the principal REST methods via his ``get``,``post``,``put`` and ``delete`` methods. They all take one or more URL paths as arguments. 
+The ``rest`` object allow the creation of the major REST methods via his ``get``,``post``,``put`` and ``delete`` methods. They all take one or more URL paths as arguments. 
 
 To handle the corresponding HTTP request, we call the ``then``method on the ``rest``object. It takes a closure as only argument.
 
