@@ -11,7 +11,7 @@ The kind of applications are
 
 Hot provide simple api's for dealing with databases (SQL/NOSQL), security and external HTTP api's.
 
-An app developed with Hot has the following characteristics:
+Apps developed with Hot share the following characteristics:
 * coded with a dynamic language
 * Maps/Dictionaries are central
 * code is **non blocking**
