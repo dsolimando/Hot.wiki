@@ -33,7 +33,7 @@ Groovy ``DELETE`` example:
         'DELETE response from Groovy'
     } 
 
-### The ``then`` method
+### The ``closure`` handler
 
 The **closure** handling the HTTP request is the only argument passed to the ``then`` method. This closure receives a ``request``object as only argument.
 
