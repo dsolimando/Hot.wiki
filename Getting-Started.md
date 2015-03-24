@@ -1,4 +1,4 @@
-The starting point of any Hot application is the ``hot`` command line tool provided in the Hot binary distribution.
+The starting point of any Hot application is the ``hot`` command line tool provided with the Hot binary distribution.
 
 To start programming with Hot, just follow these steps:
 
