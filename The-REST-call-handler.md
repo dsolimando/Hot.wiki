@@ -127,7 +127,7 @@ For the following client call:
            -H 'Content-Type: application/xml'
            http://localhost:8080/rest/albums
 
-##### Groovy Show
+##### Groovy
 
 In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy-lang.org/latest/html/api/groovy/util/XmlSlurper.html) 
 
@@ -136,15 +136,15 @@ In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy
           print album.@name        // La folie
       }
 
-##### Javascript Show
+##### Javascript
 
 In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wikipedia.org/wiki/ECMAScript_for_XML) JS XML extension objects.
-
-      $ curl -d '<?xml version="1.0" encoding="utf-8" ?><album name="La folie"></album>'
-           -H 'Content-Type: application/xml'
-           http://localhost:8080/rest/albums
 
       rest.post('/albums').then(function(request){
           var album = request.requestBody
           print album.@name        // La folie
       })
+
+##### Python
+
+In Python, XML payload will be parsed with the standard Java DOM API. A [Document](http://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html)
