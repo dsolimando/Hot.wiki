@@ -121,20 +121,22 @@ If the client define a JSON content type in his request, the payload will be aut
 
 `XML` payloads will be converted but in different formats depending of the programming language used.
 
-##### Groovy
-
-In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy-lang.org/latest/html/api/groovy/util/XmlSlurper.html) 
+For the following client call:
 
       $ curl -d '<?xml version="1.0" encoding="utf-8" ?><album name="La folie"></album>'
            -H 'Content-Type: application/xml'
            http://localhost:8080/rest/albums
+
+##### Groovy Show
+
+In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy-lang.org/latest/html/api/groovy/util/XmlSlurper.html) 
 
       rest.post('/albums').then { request ->
           def album = request.requestBody
           print album.@name        // La folie
       }
 
-##### Javascript
+##### Javascript Show
 
 In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wikipedia.org/wiki/ECMAScript_for_XML) JS XML extension objects.
 
