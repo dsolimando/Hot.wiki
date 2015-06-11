@@ -102,10 +102,23 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          request.pathParams.band + ' ' + request.pathParams.id
     }
 
+#### requestParams
 
-    
+`requestParams` object field contains parameters passed by the client in the URL. 
 
+##### Example of client call
 
+     curl http://localhost:8080/rest/records/search?band=neworder&year=1981&year=1982
+
+##### Javascript show
+
+     rest.get('/records/search').then(function(request) {
+         hprint (request.requestParams.band[0])    // neworder
+         hprint (request.requestParams.year[0])    // 1981
+         hprint (request.requestParams.year[1])    // 1982
+
+         return 'Movement, Power, Corruption and lies'
+     })
 
 
   
