@@ -108,7 +108,7 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
 
 ##### Example of client call
 
-     curl http://localhost:8080/rest/records/search?band=neworder&year=1981&year=1982
+     $ curl http://localhost:8080/rest/records/search?band=neworder&year=1981&year=1982
 
 ##### Javascript show
 
