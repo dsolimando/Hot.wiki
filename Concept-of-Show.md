@@ -1,4 +1,4 @@
-A show is the Hot **package of code**. Like a browser tab, each show is **single threaded** meaning code inside cannot be blocking. Show code is packaged as a script file with one of the following extensions:
+A show is the Hot **package of code**. Each show is **single threaded** meaning code inside cannot be blocking. Show code is packaged as a script file with one of the following extensions:
 * `.show.groovy` for a groovy show
 * `.show.js` for a javascript show
 * `.show.py` for a python show 
@@ -10,7 +10,7 @@ A show can do multiple things like
 
 ##`show` variable
 
-Like any browser app having the global `window` var, a show has the `show` variable that exposes framework functionalities to the developper
+A show has the `show` variable that exposes framework functionalities to the developper
 * `show.rest` object for creating **REST endpoints**
 * `show.websocket` object for creating **web sockets**
 * `show.db` map of objects for querying pre-configured databases
