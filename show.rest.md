@@ -2,6 +2,15 @@
 
 In a ``show``, this object is accessible directly as the ``rest``variable. It let you create [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) HTTP endpoints.
 
+Each endpoint is behind the `/rest/` path
+
+#### Example of endpoints URL's
+
+    $ curl http://localhost:8080/rest/companies
+    $ curl http://localhost:8080/rest/bands
+    $ curl http://localhost:8080/rest/banks
+    
+
 ### ``GET``/``POST``/``PUT``/``DELETE`` methods
 
 The ``rest`` object allow the creation **REST HTTP endpoints**. The major REST operations are supported via the ``get``,``post``,``put`` and ``delete`` methods. They all take one or more **URL paths** as arguments. 
