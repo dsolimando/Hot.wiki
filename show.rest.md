@@ -102,7 +102,7 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          request.pathParams.band + ' ' + request.pathParams.id
     }
 
-### `requestParams`
+#### `requestParams`
 
 `requestParams` object field contains parameters passed by the client in the URL. 
 
