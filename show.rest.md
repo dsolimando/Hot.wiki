@@ -75,3 +75,37 @@ It contains the HTTP headers sent by the client.
        print request.headers['Content-type']   // application/xml
 
     rest.get('/test').then(handleGetTest)
+
+#### `pathParams`
+
+The URI defined as `get/post/put/delete` methods param can be a template with substitution variables.
+A URI Template is a URI-like string, containing one or more variable names. When you substitute values for these variables, the template becomes a URI.
+
+The `pathParams` field gives a convenient access to these variables.
+
+##### Example of URI template
+
+    rest.get('/records/${band}/songs/${id}')
+
+The `band`and `id` variables will be evaluated at runtime and injected in the `pathParams` map.
+
+##### Example of client call
+
+    $ curl http://localhost:8080/rest/records/stranglers/songs/1
+
+##### Groovy Show
+
+    rest.get('/records/${band}/songs/${id}').then { request ->
+         println request.pathParams.band    // stranglers
+         println request.pathParams.id      // 1
+         
+         request.pathParams.band + ' ' + request.pathParams.id
+    }
+
+
+    
+
+
+
+
+  
