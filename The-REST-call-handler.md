@@ -93,7 +93,7 @@ Depending of the `Content-Type` HTTP header fixed by the client, the payload wil
 
 ##### `Content-Type: text/plain`
 
-In absence of `Content-Type` or if `text/plain` is defined, the `requestBody` field will have a plain String value
+In absence of `Content-Type` or if `text/plain` is defined, no data conversion is operated. The `requestBody` field will have a plain String value
 
      $ curl -d 'Everything goes green' http://localhost:8080/rest/plain
 
