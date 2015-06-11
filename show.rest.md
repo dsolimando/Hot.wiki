@@ -147,7 +147,7 @@ In absence of `Content-Type` or if `text/plain` is defined, the `requestBody` fi
   
 ##### `Content-Type: application/json`
 
-If client defined a JSON content type in his request than the payload will be automatically converted to a Map/Object/Dictionary in Groovy/Javascript/Python
+If the client define a JSON content type in his request, the payload will be automatically converted to a Map/Object/Dictionary in Groovy/Javascript/Python
 
      $ curl -d '{"album":"Black And White", "band": "The Stranglers"}' 
            -H 'Content-Type: application/json'
