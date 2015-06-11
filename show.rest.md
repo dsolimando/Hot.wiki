@@ -160,3 +160,11 @@ If the client define a JSON content type in his request, the payload will be aut
           print data['band']         // The Stranglers
 
       rest.post('/albums').then(handleAlbumPosts)
+
+#### `Content-Type: application/xml`
+
+`XML` payloads will be converted but in different formats depending of the programming language used.
+
+##### Groovy
+
+In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy-lang.org/latest/html/api/groovy/util/XmlSlurper.html) 
