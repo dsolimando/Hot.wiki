@@ -1,7 +1,7 @@
 A show is the Hot **package of code**. Each show is **single threaded** meaning code inside cannot be blocking. Show code is packaged as a script file with one of the following extensions:
-* `.show.groovy` for a groovy show
-* `.show.js` for a javascript show
-* `.show.py` for a python show 
+* `.show.groovy` show written in groovy
+* `.show.js` show written in javascript
+* `.show.py` show written in python 
 
 A show can do multiple things like 
 * exposing **REST** services
