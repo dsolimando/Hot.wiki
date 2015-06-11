@@ -2,7 +2,7 @@
 
 In a ``show``, this object is accessible directly as the ``rest``variable. It let you create [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) HTTP endpoints.
 
-Each endpoint is behind the `/rest/` path
+Each endpoint is hidden behind the `/rest/` path
 
 #### Example of endpoints URL's
 
