@@ -50,11 +50,26 @@ Depending of the language used Groovy, Javascript or Python, the headers field o
 
 It contains the HTTP headers sent by the client.
 
-##### Groovy Exemple
+##### Example of client call
 
     $ curl -H "Accept: application/json" -H "Content-type: application/xml" http://localhost:8080/rest/test
+
+##### Groovy Show
 
     rest.get('/test').then { request ->
         println request.headers['Accept']         // application/json
         println request.headers['Content-type']   // application/xml
     }
+
+##### Javascript Show
+
+     rest.get('/test').then(function(request) {
+        hprint request.headers['Accept']         // application/json
+        hprint request.headers['Content-type']   // application/xml
+     })
+
+##### Python Show
+
+    def handleGetTest (request):
+       print request.headers['Accept']         // application/json
+       print request.headers['Content-type']   // application/xml
