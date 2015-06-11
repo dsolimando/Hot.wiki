@@ -49,3 +49,12 @@ This object has the following fields:
 Depending of the language used Groovy, Javascript or Python, the headers field of the request can be respectively a ``Map`` an ``object`` or a ``dictionary``. 
 
 It contains the HTTP headers sent by the client.
+
+##### Groovy Exemple
+
+    $ curl -H "Accept: application/json" -H "Content-type: application/xml" http://localhost:8080/rest/test
+
+    rest.get('/test').then { request ->
+        println request.headers['Accept']         // application/json
+        println request.headers['Content-type']   // application/xml
+    }
