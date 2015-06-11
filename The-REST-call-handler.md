@@ -142,9 +142,10 @@ In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wiki
 
       rest.post('/albums').then(function(request){
           var album = request.requestBody
-          print album.@name        // La folie
+          print album.@name                      // La folie
       })
 
 ##### Python
 
-In Python, XML payload will be parsed with the standard Java DOM API. A [Document](http://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html)
+In Python, XML payload will be parsed with the standard Java DOM API. A [Document](http://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) instance will be store in the `requestBody` field.
+
