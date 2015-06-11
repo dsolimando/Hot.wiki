@@ -41,7 +41,7 @@ It contains the HTTP headers sent by the client.
 
     rest.get('/test').then(handleGetTest)
 
-#### `pathParams`
+#### `request.pathParams`
 
 The URI defined as `get/post/put/delete` methods param can be a template with substitution variables.
 A URI Template is a URI-like string, containing one or more variable names. When you substitute values for these variables, the template becomes a URI.
@@ -67,7 +67,7 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          request.pathParams.band + ' ' + request.pathParams.id
     }
 
-#### `requestParams`
+#### `request.requestParams`
 
 `requestParams` object field contains parameters passed by the client in the URL. 
 
@@ -85,7 +85,7 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          return 'Movement, Power, Corruption and lies'
      })
 
-#### `requestBody`
+#### `request.requestBody`
 
 The last field of the `request` object is `requestBody`. It contains the payload sent by the client with the HTTP request. 
 
