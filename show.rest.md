@@ -145,3 +145,18 @@ In absence of `Content-Type` or if `text/plain` is defined, the `requestBody` fi
          println request.requestBody       // Everything goes green
      }
   
+##### `Content-Type: application/json`
+
+If client defined a JSON content type in his request than the payload will be automatically converted to a Map/Object/Dictionary in Groovy/Javascript/Python
+
+     $ curl -d '{"album":"Black And White", "band": "The Stranglers"}' 
+           -H 'Content-Type: application/json'
+           http://localhost:8080/rest/albums
+
+
+      def handleAlbumPosts(request):
+          data = request.requestBody
+          print data['album']        // Black And White
+          print data['band']         // The Stranglers
+
+      rest.post('/albums').then(handleAlbumPosts)
