@@ -42,4 +42,4 @@ Groovy ``DELETE`` example:
         'DELETE response from Groovy'
     } 
 
-For REST call handling code, go there
+For REST call handling code, go [there](https://github.com/dsolimando/Hot/wiki/The-REST-call-handler)
