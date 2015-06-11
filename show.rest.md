@@ -129,5 +129,13 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          return 'Movement, Power, Corruption and lies'
      })
 
+#### `requestBody`
 
+The last field of the `request` object is `requestBody`. It contains the payload sent by the client with the HTTP request. 
+
+Depending of the `Content-Type` HTTP header fixed by the client, the payload will be converted to the appropriate data type
+
+##### `Content-Type: text/plain`
+
+In absence of `Content-Type` or if `text/plain` is defined, the `requestBody` field will have a plain String value
   
