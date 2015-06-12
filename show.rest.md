@@ -60,3 +60,22 @@ More details on the request object can be found [here](https://github.com/dsolim
 The callback return object will be the response returned to the client. Multiple return types are supported and automatic response conversion can be performed.
 
 Response conversion will be performed if content negotiation is realized by the client using the `Accept` HTTP header. In absence of header, a basic `toString` transformation will be applied by the framework.
+
+#### `Accept application/json`
+
+The response will be converted to a JSON object. Conversion only succeed if a `[Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)`/`[Object](http://www.w3schools.com/js/js_objects.asp)`/`[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries)` is returned from the Groovy/Javascript/Python closure.
+
+Given the following client call
+
+    $ curl -H 'Accept application/json' http://localhost/rest/albums
+
+and this Groovy show:
+
+    rest.get('/albums').then { req ->
+        [ [ name: 'La folie', band: 'The Stranglers'],
+          [ name: 'Movement', band: 'New Order']]
+    }
+
+The HTTP response body will be 
+
+    [{"name":"La folie","band":"The Stranglers"},{"name":"Movement","band":"New Order"}]
