@@ -133,7 +133,7 @@ In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy
 
       rest.post('/albums').then { request ->
           def album = request.requestBody
-          print album.@name        // La folie
+          print album.@name                      // La folie
       }
 
 ###### Javascript
@@ -151,7 +151,7 @@ In Python, XML payload will be parsed with the standard Java DOM API. A [Documen
 
       def handleAlbumsPost(req):
         document = req.requestBody
-        print document.getElementsByTagName('album').item(0).getAttribute('name')
+        print document.getElementsByTagName('album').item(0).getAttribute('name')         // La folie
         return ""
 
-      rest.post('/albums').then(handleXML)
+      rest.post('/handleAlbumsPost').then(handleXML)
