@@ -63,7 +63,7 @@ Response conversion will be performed if content negotiation is realized by the 
 
 #### `Accept application/json`
 
-The response will be converted to a JSON object. Conversion only succeed if a `[Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)`/`[Object](http://www.w3schools.com/js/js_objects.asp)`/`[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries)` is returned from the Groovy/Javascript/Python closure.
+The response will be converted to a JSON object. Conversion only succeed if a [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries) is returned from the Groovy/Javascript/Python closure.
 
 Given the following client call
 
