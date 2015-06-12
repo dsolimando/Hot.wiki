@@ -121,7 +121,7 @@ If the client define a JSON content type in his request, the payload will be aut
 
 `XML` payloads will be converted but in different formats depending of the programming language used.
 
-For the following client call:
+Considering the following client call:
 
       $ curl -d '<?xml version="1.0" encoding="utf-8" ?><album name="La folie"></album>'
            -H 'Content-Type: application/xml'
