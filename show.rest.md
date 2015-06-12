@@ -59,4 +59,4 @@ More details on the request object can be found [here](https://github.com/dsolim
 
 The callback return object will be the response returned to the client. Multiple return types are supported and automatic response conversion can be performed.
 
-Response conversion will be performed if content negotiation is realized by the client using the `Accept` HTTP header. In absence of header, a basic `toString` transformation will be performed by the framework.
+Response conversion will be performed if content negotiation is realized by the client using the `Accept` HTTP header. In absence of header, a basic `toString` transformation will be applied by the framework.
