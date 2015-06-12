@@ -42,4 +42,15 @@ Groovy ``DELETE`` example:
         'DELETE response from Groovy'
     } 
 
-For REST call handling code, go [there](https://github.com/dsolimando/Hot/wiki/The-REST-call-handler)
+### The REST call handler
+
+The **closure** handling the HTTP request is the only argument passed to the ``then`` method. This closure receives a ``request``object as only argument.
+
+This object has the following fields:
+
+* ``headers`` a map containing HTTP headers sent by the client
+* ``pathParams`` a map containing substitution variables from the URL
+* ``requestParams`` a map containing URL parameters sent by the client
+* ``requestBody`` an object containing the request body
+
+More details on the request object can be found [here](https://github.com/dsolimando/Hot/wiki/The-REST-call-handler)
