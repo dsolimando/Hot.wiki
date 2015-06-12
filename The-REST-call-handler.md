@@ -149,3 +149,9 @@ In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wiki
 
 In Python, XML payload will be parsed with the standard Java DOM API. A [Document](http://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) instance will be store in the `requestBody` field.
 
+      def handleXML(req):
+        document = req.requestBody
+        print document.getElementsByTagName('album').item(0).getAttribute('name')
+        return ""
+
+      rest.post('/xmlpy').then(handleXML)
