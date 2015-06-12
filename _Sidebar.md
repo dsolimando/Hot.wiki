@@ -2,4 +2,4 @@
 * [Getting started](https://github.com/dsolimando/Hot/wiki/Getting-Started)
 * [Concept of Show](https://github.com/dsolimando/Hot/wiki/Concept-of-Show)
     * [show.rest](https://github.com/dsolimando/Hot/wiki/show.rest)
-          * [The REST call handler](https://github.com/dsolimando/Hot/wiki/The-REST-call-handler)
+          * [The Request object](https://github.com/dsolimando/Hot/wiki/The-Request-object)
