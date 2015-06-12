@@ -154,4 +154,4 @@ In Python, XML payload will be parsed with the standard Java DOM API. A [Documen
         print document.getElementsByTagName('album').item(0).getAttribute('name')         // La folie
         return ""
 
-      rest.post('/handleAlbumsPost').then(handleXML)
+      rest.post('/albums').then(handleAlbumsPost)
