@@ -101,6 +101,10 @@ In absence of `Content-Type` or if `text/plain` is defined, no data conversion i
          println request.requestBody       // Everything goes green
      }
   
+##### `Content-Type: application/octet-stream`
+
+The `requestBody` field will contain a Java byte[] array containing binary request body.
+
 ##### `Content-Type: application/json`
 
 If the client define a JSON content type in his request, the payload will be automatically converted to a Map/Object/Dictionary in Groovy/Javascript/Python
