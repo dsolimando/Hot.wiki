@@ -53,4 +53,4 @@ This object has the following fields:
 * ``requestParams`` a map containing URL parameters sent by the client
 * ``requestBody`` an object containing the request body
 
-More details on the request object can be found [here](https://github.com/dsolimando/Hot/wiki/The-REST-call-handler)
+More details on the request object can be found [here](https://github.com/dsolimando/Hot/wiki/The-Request-object)
