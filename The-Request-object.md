@@ -5,31 +5,31 @@ The `Request` object has the following fields:
 * ``requestParams`` a map containing URL parameters sent by the client
 * ``requestBody`` an object containing the request body
 
-#### ``request.headers``
+## ``request.headers``
 
 Depending of the language used Groovy, Javascript or Python, the headers field of the request can be respectively a ``Map`` an ``object`` or a ``dictionary``. 
 
 It contains the HTTP headers sent by the client.
 
-##### Example of client call
+### Example of client call
 
     $ curl -H "Accept: application/json" -H "Content-type: application/xml" http://localhost:8080/rest/test
 
-##### Groovy Show
+### Groovy Show
 
     rest.get('/test').then { request ->
         println request.headers['Accept']         // application/json
         println request.headers['Content-type']   // application/xml
     }
 
-##### Javascript Show
+### Javascript Show
 
      rest.get('/test').then(function(request) {
         hprint request.headers['Accept']         // application/json
         hprint request.headers['Content-type']   // application/xml
      })
 
-##### Python Show
+### Python Show
 
     def handleGetTest (request):
        print request.headers['Accept']         // application/json
@@ -37,24 +37,24 @@ It contains the HTTP headers sent by the client.
 
     rest.get('/test').then(handleGetTest)
 
-#### `request.pathParams`
+## `request.pathParams`
 
 The URI defined as `get/post/put/delete` methods param can be a template with substitution variables.
 A URI Template is a URI-like string, containing one or more variable names. When you substitute values for these variables, the template becomes a URI.
 
 The `pathParams` field gives a convenient access to these variables.
 
-##### Example of URI template
+## Example of URI template
 
     rest.get('/records/${band}/songs/${id}')
 
 The `band`and `id` variables will be evaluated at runtime and injected in the `pathParams` map.
 
-##### Example of client call
+### Example of client call
 
     $ curl http://localhost:8080/rest/records/stranglers/songs/1
 
-##### Groovy Show
+### Groovy Show
 
     rest.get('/records/${band}/songs/${id}').then { request ->
          println request.pathParams.band    // stranglers
@@ -63,15 +63,15 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          request.pathParams.band + ' ' + request.pathParams.id
     }
 
-#### `request.requestParams`
+## `request.requestParams`
 
 `requestParams` object field contains parameters passed by the client in the URL. 
 
-##### Example of client call
+### Example of client call
 
      $ curl http://localhost:8080/rest/records/search?band=neworder&year=1981&year=1982
 
-##### Javascript show
+### Javascript show
 
      rest.get('/records/search').then(function(request) {
          hprint (request.requestParams.band[0])    // neworder
@@ -81,13 +81,13 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
          return 'Movement, Power, Corruption and lies'
      })
 
-#### `request.requestBody`
+## `request.requestBody`
 
 The last field of the `request` object is `requestBody`. It contains the payload sent by the client with the HTTP request. 
 
 Depending of the `Content-Type` HTTP header fixed by the client, the payload will be converted to the appropriate data type
 
-##### `Content-Type: text/plain`
+### `Content-Type: text/plain`
 
 In absence of `Content-Type` or if `text/plain` is defined, no data conversion is operated. The `requestBody` field will have a plain String value
 
@@ -97,11 +97,11 @@ In absence of `Content-Type` or if `text/plain` is defined, no data conversion i
          println request.requestBody       // Everything goes green
      }
   
-##### `Content-Type: application/octet-stream`
+### `Content-Type: application/octet-stream`
 
 The `requestBody` field will contain a Java byte[] array containing binary request body.
 
-##### `Content-Type: application/json`
+### `Content-Type: application/json`
 
 If the client define a JSON content type in his request, the payload will be automatically converted to a Map/Object/Dictionary in Groovy/Javascript/Python
 
@@ -117,7 +117,7 @@ If the client define a JSON content type in his request, the payload will be aut
 
       rest.post('/albums').then(handleAlbumPosts)
 
-##### `Content-Type: application/xml`
+### `Content-Type: application/xml`
 
 `XML` payloads will be converted but in different formats depending of the programming language used.
 
@@ -127,7 +127,7 @@ Considering the following client call:
            -H 'Content-Type: application/xml'
            http://localhost:8080/rest/albums
 
-###### Groovy
+#### Groovy
 
 In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy-lang.org/latest/html/api/groovy/util/XmlSlurper.html) 
 
@@ -136,7 +136,7 @@ In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy
           print album.@name                      // La folie
       }
 
-###### Javascript
+#### Javascript
 
 In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wikipedia.org/wiki/ECMAScript_for_XML) JS XML extension objects.
 
@@ -145,7 +145,7 @@ In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wiki
           print album.@name                      // La folie
       })
 
-###### Python
+#### Python
 
 In Python, XML payload will be parsed with the standard Java DOM API. A [Document](http://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) instance will be store in the `requestBody` field.
 
