@@ -117,7 +117,7 @@ If the client define a JSON content type in his request, the payload will be aut
 
       rest.post('/albums').then(handleAlbumPosts)
 
-#### `Content-Type: application/xml`
+##### `Content-Type: application/xml`
 
 `XML` payloads will be converted but in different formats depending of the programming language used.
 
@@ -127,7 +127,7 @@ For the following client call:
            -H 'Content-Type: application/xml'
            http://localhost:8080/rest/albums
 
-##### Groovy
+###### Groovy
 
 In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy-lang.org/latest/html/api/groovy/util/XmlSlurper.html) 
 
@@ -136,7 +136,7 @@ In Groovy, an XML payload will be converted to a [XmlSlurper](http://docs.groovy
           print album.@name        // La folie
       }
 
-##### Javascript
+###### Javascript
 
 In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wikipedia.org/wiki/ECMAScript_for_XML) JS XML extension objects.
 
@@ -145,7 +145,7 @@ In Javascript, XML payloads will be parsed and converted to [E4X](http://en.wiki
           print album.@name                      // La folie
       })
 
-##### Python
+###### Python
 
 In Python, XML payload will be parsed with the standard Java DOM API. A [Document](http://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) instance will be store in the `requestBody` field.
 
