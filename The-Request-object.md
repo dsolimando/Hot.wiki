@@ -1,4 +1,9 @@
+The `Request` object has the following fields:
 
+* ``headers`` a map containing HTTP headers sent by the client
+* ``pathParams`` a map containing substitution variables from the URL
+* ``requestParams`` a map containing URL parameters sent by the client
+* ``requestBody`` an object containing the request body
 
 #### ``request.headers``
 
