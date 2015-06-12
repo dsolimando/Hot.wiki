@@ -44,7 +44,7 @@ A URI Template is a URI-like string, containing one or more variable names. When
 
 The `pathParams` field gives a convenient access to these variables.
 
-## Example of URI template
+### Example of URI template
 
     rest.get('/records/${band}/songs/${id}')
 
