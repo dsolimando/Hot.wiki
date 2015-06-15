@@ -106,15 +106,15 @@ Given the following client call
 
     $ curl -H 'Accept application/xml' http://localhost/rest/albums
 
-and this Groovy show:
+and this Javascript show:
 
-```groovy
-    rest.get('/albums').then { req ->
-         [ album: [
-              [ name: 'La folie', band: 'The Stranglers'],
-              [ name: 'Movement', band: 'New Order']
-          ]]
-    }
+```javascript
+    rest.get('/albums').then(function (request) { 
+         return { album: [
+              { name: 'La folie', band: 'The Stranglers'},
+              { name: 'Movement', band: 'New Order'}
+          ]}
+    })
 ```
 
 The HTTP response body will be 
