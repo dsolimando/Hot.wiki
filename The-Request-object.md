@@ -48,7 +48,7 @@ The `pathParams` field gives a convenient access to these variables.
 
 ### Example of URI template
 ```javascript
-    rest.get('/records/${band}/songs/${id}')
+    rest.get('/records/{band}/songs/{id}')
 ```
 The `band`and `id` variables will be evaluated at runtime and injected in the `pathParams` map.
 
@@ -58,7 +58,7 @@ The `band`and `id` variables will be evaluated at runtime and injected in the `p
 ```
 ### Groovy Show
 ```groovy
-    rest.get('/records/${band}/songs/${id}').then { request ->
+    rest.get('/records/{band}/songs/{id}').then { request ->
          println request.pathParams.band    // stranglers
          println request.pathParams.id      // 1
          
