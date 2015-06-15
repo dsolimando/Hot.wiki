@@ -117,8 +117,8 @@ If the client define a JSON content type in his request, the payload will be aut
 ```python
       def handleAlbumPosts(request):
           data = request.requestBody
-          print data['album']        // Black And White
-          print data['band']         // The Stranglers
+          print data['album']        # Black And White
+          print data['band']         # The Stranglers
 
       rest.post('/albums').then(handleAlbumPosts)
 ```
