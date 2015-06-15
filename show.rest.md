@@ -101,3 +101,33 @@ The response will be converted to XML. The returned object must have one of the 
 * a JAXB2 [annoted](https://jaxb.java.net/nonav/2.2.3u1/docs/api/javax/xml/bind/annotation/XmlRootElement.html) Java object
 * a [Document](https://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) Java object
 * a plain String object
+
+Given the following client call
+
+    $ curl -H 'Accept application/xml' http://localhost/rest/albums
+
+and this Groovy show:
+
+```groovy
+    rest.get('/albums').then { req ->
+         [ album: [
+              [ name: 'La folie', band: 'The Stranglers'],
+              [ name: 'Movement', band: 'New Order']
+          ]]
+    }
+```
+
+The HTTP response body will be 
+
+```xml
+<albums>
+  <album>
+    <name>La folie</name>
+    <band>The Stranglers</band>
+  </album>
+  <album>
+    <name>Movement</name>
+    <band>New Order</band>
+  </album>
+</albums>
+```
