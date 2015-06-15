@@ -45,9 +45,11 @@ Python ``PUT`` example:
 
 Groovy ``DELETE`` example:
 
+```groovy
     rest.delete("/pet").then { request ->
         'DELETE response from Groovy'
     } 
+```
 
 ### The request callback
 
@@ -78,14 +80,18 @@ Given the following client call
 
 and this Groovy show:
 
+```groovy
     rest.get('/albums').then { req ->
         [ [ name: 'La folie', band: 'The Stranglers'],
           [ name: 'Movement', band: 'New Order']]
     }
+```
 
 The HTTP response body will be 
 
+```json
     [{"name":"La folie","band":"The Stranglers"},{"name":"Movement","band":"New Order"}]
+```
 
 #### `Accept application/xml`
 
