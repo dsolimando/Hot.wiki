@@ -34,8 +34,8 @@ It contains the HTTP headers sent by the client.
 ### Python Show
 ```python
     def handleGetTest (request):
-       print request.headers['Accept']         // application/json
-       print request.headers['Content-type']   // application/xml
+       print request.headers['Accept']         # application/json
+       print request.headers['Content-type']   # application/xml
 ```
     rest.get('/test').then(handleGetTest)
 
