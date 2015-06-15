@@ -6,10 +6,11 @@ Each endpoint is hidden behind the `/rest/` path
 
 #### Example of endpoints URL's
 
+```bash
     $ curl http://localhost:8080/rest/companies
     $ curl http://localhost:8080/rest/bands
     $ curl http://localhost:8080/rest/banks
-    
+```
 
 ### ``GET``/``POST``/``PUT``/``DELETE`` methods
 
