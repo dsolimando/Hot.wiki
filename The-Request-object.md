@@ -36,9 +36,9 @@ It contains the HTTP headers sent by the client.
     def handleGetTest (request):
        print request.headers['Accept']         # application/json
        print request.headers['Content-type']   # application/xml
-```
-    rest.get('/test').then(handleGetTest)
 
+    rest.get('/test').then(handleGetTest)
+```
 ## `request.pathParams`
 
 The URI defined as `get/post/put/delete` methods param can be a template with substitution variables.
