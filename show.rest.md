@@ -98,6 +98,6 @@ The HTTP response body will be
 The response will be converted to XML. The returned object must have one of the following types:
 
 * [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries)
-* a JAXB2 annotated Java object
+* a JAXB2 [annoted](https://jaxb.java.net/nonav/2.2.3u1/docs/api/javax/xml/bind/annotation/XmlRootElement.html) Java object
 * a [Document](https://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) Java object
 * a plain String object
