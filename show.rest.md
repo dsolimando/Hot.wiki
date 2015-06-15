@@ -20,22 +20,28 @@ To handle the corresponding HTTP request, we call the ``then``method on the ``re
 
 Groovy ``GET`` example:
 
+```groovy
     rest.get("/hello").then { request ->
         'GET response from Groovy'
     } 
+```
 
 Javascript ``POST`` example:
 
+```javascript
     rest.post('/pet').then(function(request) {
          return 'POST response from JS'
     })
+```
 
 Python ``PUT`` example:
 
+```python
     def handleHello(request):
         return 'PUT response from Python'
 
     rest.put('/pet').then(handleHello)
+```
 
 Groovy ``DELETE`` example:
 
