@@ -154,5 +154,9 @@ rest.get('/albums_jaxb').then {
 will output the following HTTP response body
 
 ```xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><album><band>Depenche Mode</band><name>Violator</name></album>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<album>
+  <band>Depenche Mode</band>
+  <name>Violator</name>
+</album>
 ```
