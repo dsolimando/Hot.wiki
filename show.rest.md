@@ -155,4 +155,4 @@ will output the following HTTP response body
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?><album><band xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Depenche Mode</band><name xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Violator</name></album>
-``
+```
