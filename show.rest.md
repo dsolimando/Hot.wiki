@@ -101,6 +101,8 @@ The response will be converted to XML. The returned object must have one of the 
 * a JAXB2 [annoted](https://jaxb.java.net/nonav/2.2.3u1/docs/api/javax/xml/bind/annotation/XmlRootElement.html) Java object
 * a [Document](https://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) Java object
 * a plain String object
+* a E4X XML object instance
+* a Groovy [XmlSlurper](http://www.groovy-lang.org/processing-xml.html#_xmlparser_and_xmlslurper) instance
 
 Given the following client call
 
