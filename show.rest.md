@@ -142,8 +142,8 @@ For the same client call and the following Groovy show
 @XmlRootElement
 @XmlAccessorType( XmlAccessType.FIELD )
 class Album {
-  def band
-  def name
+  String band
+  String name
 }
 
 rest.get('/albums_jaxb').then {
@@ -154,9 +154,5 @@ rest.get('/albums_jaxb').then {
 will output the following HTTP response body
 
 ```xml
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<album>
-   <band xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Depenche Mode</band>
-   <name xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Violator</name>
-</album>
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><album><band>Depenche Mode</band><name>Violator</name></album>
 ```
