@@ -146,7 +146,7 @@ class Album {
   String name
 }
 
-rest.get('/albums_jaxb').then {
+rest.get('/albums').then {
   new Album(band:'Depenche Mode',name:'Violator')
 }
 ```
