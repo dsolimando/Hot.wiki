@@ -136,7 +136,7 @@ The HTTP response body will be
 
 ##### JAXB2 object
 
-For the same client call and the following Groovy show
+The same client call and the following Groovy show
 
 ```groovy
 @XmlRootElement
