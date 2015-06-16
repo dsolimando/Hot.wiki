@@ -133,3 +133,26 @@ The HTTP response body will be
   </album>
 </albums>
 ```
+
+##### JAXB2 object
+
+For the same client call and the following Groovy show
+
+```groovy
+@XmlRootElement
+@XmlAccessorType( XmlAccessType.FIELD )
+class Album {
+  def band
+  def name
+}
+
+rest.get('/albums_jaxb').then {
+  new Album(band:'Depenche Mode',name:'Violator')
+}
+```
+
+will output the following HTTP response body
+
+```xml
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><album><band xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Depenche Mode</band><name xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema" xsi:type="xs:string">Violator</name></album>
+``
