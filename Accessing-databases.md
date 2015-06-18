@@ -57,8 +57,8 @@ will add a datasource named `db_mysql` targeting the remote `mysql1.hot.be` mysq
 CLI usage
 
 ```bash
-hot pgsql -n <datasource_name> [-h host] [-port port] [-db
-           database] [-s schema] [-u username] [-p password]
+hot pgsql -n <datasource_name> -db database -u username [-h host]
+           [-port port] [-s schema] [-p password]
  -db,--database <arg>   DB to connect to
  -h,--host <arg>        Hostname or IP address of DB server (default:
                         localhost)
