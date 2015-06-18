@@ -3,10 +3,10 @@ A show is the Hot **package of code**. Each show is **single threaded** meaning 
 * `.show.js` show written in javascript
 * `.show.py` show written in python 
 
-Shows are written for
-* exposing **REST** services
-* exposing **Web Sockets**
-* running scheduled or delayed tasks
+Shows let you
+* expose **REST** services
+* create **Web Sockets**
+* run scheduled or delayed tasks
 
 ##`show` variable
 
