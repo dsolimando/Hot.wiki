@@ -160,7 +160,7 @@ will output the following HTTP response body
   <name>Violator</name>
 </album>
 ```
-##### Python xml.dom Document
+##### A plain String value
 
 The same client call and the following Python show
 
