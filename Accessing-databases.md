@@ -31,6 +31,7 @@ CLI usage:
 ```bash
 hot mysql -n <datasource_name>  [-h host] [-port port] [-db
            database] [-s schema] [-u username] [-p password]
+
  -db,--database <arg>   DB to connect to
  -h,--host <arg>        Hostname or IP address of DB server (default:
                         localhost)
