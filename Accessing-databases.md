@@ -145,6 +145,18 @@ will add a datasource named `ibm1` targeting the remote `db2.hot.be` db2 server 
 ##### Warning
 In order to use the db2 datasource, you'll need to add the driver `jar` in the `/lib` folder at the root of your project.
 
+### HSQLDB
+
+CLI usage
+
 ```bash
-$ hot hsqldb    # will add a hsqldb database to the project
+hot hsqldb -n <datasource_name> -db database [-s schema] [-u
+           username] [-p password]
 ```
+#### Example
+
+```bash
+$ hot hsqldb -n hsqldb1  -db petclinic
+```
+
+will add a datasource named `hsqldb1`  connecting to the `petclinic` database.
