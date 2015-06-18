@@ -55,7 +55,7 @@ Groovy ``DELETE`` example:
 
 The **closure** handling the HTTP request is the only argument passed to the ``then`` method. This closure receives a ``request``object as only argument.
 
-This object has the following fields:
+The request object has the following fields:
 
 * ``headers`` a map containing HTTP headers sent by the client
 * ``pathParams`` a map containing substitution variables from the URL
