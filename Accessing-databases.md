@@ -39,11 +39,19 @@ hot mysql -n <datasource_name> -db database -u username [-h host]
  -port,--port <arg>     connection port of DB server (default: 3306)
  -u,--username <arg>    username used for DB connection
 ```
-#### Example
+#### Examples
 
 ```bash
-$ hot mysql -n db_mysql 
+$ hot mysql -n db_mysql -db petclinic -u dsolimando
 ```
+
+will add a connection to a `localhost` mysql server on the `petclinic` database. Conections will be done with the `dsolimando` mysql user.  
+
+```bash
+$ hot mysql -n db_mysql -db petclinic -u dsolimando -h mysql1.hot.be -p 6612
+```
+will add a connection to the remote `mysql1.hot.be` mysql server on the 6612 TCP port. The datasource targets the `petclinic` database and conections will be done with the `dsolimando` mysql user.  
+
 
 ```bash
 $ hot pgsql -n db_pg       # will add a postgresql database to the project
