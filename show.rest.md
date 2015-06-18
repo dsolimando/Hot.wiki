@@ -160,3 +160,29 @@ will output the following HTTP response body
   <name>Violator</name>
 </album>
 ```
+##### Document Java object
+
+The same client call and the following Python show
+
+```python
+def handleDomXml(req):
+        document = getDOMImplementation().createDocument(EMPTY_NAMESPACE,'Album',None)
+        name = document.createElement('name')
+        name.appendChild(document.createTextNode('Pornography'))
+        band = document.createElement('band')
+        band.appendChild(document.createTextNode('The cure'))
+        bband = band.firstChild.nodeValue
+        document.documentElement.appendChild(name)
+        document.documentElement.appendChild(band)
+
+        return document.toxml()
+
+rest.get('/albums').then(handleDomXml)
+```
+
+will return this HTTP response body
+
+```
+<?xml version="1.0" ?>
+<Album><name>Pornography</name><band>The cure</band></Album>
+```
