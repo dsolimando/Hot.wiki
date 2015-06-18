@@ -8,7 +8,7 @@ Shows let you
 * create **Web Sockets**
 * run scheduled or delayed tasks
 
-##`show` variable
+## The `show` variable
 
 A show has the `show` variable that exposes framework functionalities to the developper
 * `show.rest` object for creating **REST endpoints**
