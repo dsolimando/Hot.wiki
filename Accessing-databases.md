@@ -65,7 +65,7 @@ hot pgsql -n <datasource_name> -db database -u username [-h host]
  -n,--name <arg>        Name of the datasource
  -p,--password <arg>    password used for DB connection (default: empty)
  -port,--port <arg>     connection port of DB server (default: 5432)
- -s,--schema <arg>      DB schema to connect to
+ -s,--schema <arg>      Schema to be set in the search-path
  -u,--username <arg>    username used for DB connection
 ```
 
