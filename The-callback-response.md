@@ -1,3 +1,28 @@
+## `Accept application/json`
+
+The response will be converted to JSON. Conversion only succeed if a [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries) is returned from the Groovy/Javascript/Python closure.
+
+Given the following client call
+
+    $ curl -H 'Accept application/json' http://localhost/rest/albums
+
+and this Groovy show:
+
+```groovy
+    rest.get('/albums').then { req ->
+        [ [ name: 'La folie', band: 'The Stranglers'],
+          [ name: 'Movement', band: 'New Order']]
+    }
+```
+
+The HTTP response body will be 
+
+```json
+    [{"name":"La folie","band":"The Stranglers"},{"name":"Movement","band":"New Order"}]
+```
+
+## `Accept application/xml`
+
 The response will be converted to XML. The returned object must have one of the following types:
 
 * [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries)
