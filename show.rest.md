@@ -1,6 +1,6 @@
 ## The ``show.rest``object
 
-In a ``show``, the show.resy object is accessible directly via the ``rest`` variable. It let you create [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) HTTP endpoints.
+In a ``show``, the show.rest object is accessible directly via the ``rest`` variable. It let you create [REST](http://en.wikipedia.org/wiki/Representational_state_transfer) HTTP endpoints.
 
 Each endpoint is hidden behind the `/rest/` path
 
