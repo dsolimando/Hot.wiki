@@ -100,7 +100,7 @@ The response will be converted to XML. The returned object must have one of the 
 * [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries)
 * a JAXB2 [annoted](https://jaxb.java.net/nonav/2.2.3u1/docs/api/javax/xml/bind/annotation/XmlRootElement.html) Java object
 * a plain String object
-* a E4X XML object instance
+* a [E4X XML](https://en.wikipedia.org/wiki/ECMAScript_for_XML) object instance
 
 Given the following client call
 
@@ -184,3 +184,24 @@ will return this HTTP response body
 <?xml version="1.0" ?>
 <Album><name>Pornography</name><band>The cure</band></Album>
 ```
+
+##### E4X XML
+
+And finally the following Javascript code snippet
+
+```javascript
+rest.get('/albums').then(function(request) {
+  var album = "La folie"
+  var band = "The Stranglers"
+
+  return <albums><album name={album} band={band}/></albums>
+})
+```
+
+will return the following response
+
+```xml
+<albums>
+  <album band="The Stranglers" name="La folie"/>
+</albums>
+``` 
