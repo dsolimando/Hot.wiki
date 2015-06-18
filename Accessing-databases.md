@@ -29,12 +29,14 @@ where `dbtype` is one of the above RDBM's and `db_identifier` is a unique key th
 CLI usage:
 
 ```bash
-usage: hot hsqldb -n <datasource_name> [-db database] [-s schema] [-u
-           username] [-p password]
+hot mysql -n <datasource_name>  [-h host] [-port port] [-db
+           database] [-s schema] [-u username] [-p password]
  -db,--database <arg>   DB to connect to
+ -h,--host <arg>        Hostname or IP address of DB server (default:
+                        localhost)
  -n,--name <arg>        Name of the datasource
  -p,--password <arg>    password used for DB connection (default: empty)
- -s,--schema <arg>      DB schema to connect to
+ -port,--port <arg>     connection port of DB server (default: 3306)
  -u,--username <arg>    username used for DB connection
 ```
 
