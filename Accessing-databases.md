@@ -45,12 +45,12 @@ hot mysql -n <datasource_name> -db database -u username [-h host]
 $ hot mysql -n db_mysql -db petclinic -u dsolimando
 ```
 
-will add a datasource named `db_mysql` targeting a `localhost` mysql server. The datasource will connect to the `petclinic` database. Conections will be done with the `dsolimando` mysql user.  
+will add a datasource named `db_mysql` targeting a `localhost` mysql server. The datasource will connect to the `petclinic` database. Connections will be done with the `dsolimando` mysql user.  
 
 ```bash
-$ hot mysql -n db_mysql -db petclinic -u dsolimando -h mysql1.hot.be -p 6612
+$ hot mysql -n db_mysql -db petclinic -u dsolimando -p toto -h mysql1.hot.be -port 6612
 ```
-will add a datasource named `db_mysql` targeting the remote `mysql1.hot.be` mysql server on the 6612 TCP port. The datasource will connect to the `petclinic` database and conections will be done with the `dsolimando` mysql user.  
+will add a datasource named `db_mysql` targeting the remote `mysql1.hot.be` mysql server on the 6612 TCP port. The datasource will connect to the `petclinic` database and connections will be done with the `dsolimando` mysql user and the `toto` password.  
 
 ### Postgresql
 
@@ -68,10 +68,25 @@ hot pgsql -n <datasource_name> -db database -u username [-h host]
  -s,--schema <arg>      Schema to be set in the search-path
  -u,--username <arg>    username used for DB connection
 ```
+#### Examples
 
 ```bash
-$ hot pgsql -n db_pg       # will add a postgresql database to the project
+$ hot pgsql -n pg1 -db petclinic -u dsolimando
 ```
+
+will add a datasource named `pg1` targeting a `localhost` postgresql server. The datasource will connect to the `petclinic` database. Connections will be done with the `dsolimando` mysql user.  
+
+```bash
+$ hot pgsql -n pg2 -db petclinic -u dsolimando -p toto -h pg2.hot.be -port 9864
+```
+
+will add a datasource named `pg2` targeting the remote `pg2.hot.be` postgresql server on the 9864 TCP port. The datasource will connect to the `petclinic` database and conections will be done with the `dsolimando` user and `toto` password.  
+
+```bash
+$ hot pgsql -n pg2 -db petclinic -u dsolimando -p toto -h pg2.hot.be -port 9864 -schema sch1
+```
+
+Same as previous command but scoping statements to the `sch1` database schema
 
 ```bash
 $ hot oracle    # will add a oracle database to the project
