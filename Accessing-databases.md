@@ -160,3 +160,27 @@ $ hot hsqldb -n hsqldb1  -db petclinic
 ```
 
 will add a datasource named `hsqldb1`  connecting to the `petclinic` database.
+
+### Mongodb
+
+CLI usage
+
+```bash
+hot mongo -n <datasource_name> –db database [-h host] [-port port]
+           [-u username] [-p password]
+ -db,--database <arg>   DB to connect to
+ -h,--host <arg>        Hostname or IP address of MongoDB server (default:
+                        localhost)
+ -n,--name <arg>        Name of the datasource
+ -p,--password <arg>    password used for DB connection (default: empty)
+ -port,--port <arg>     connection port of MongoDB server (default: 27017)
+ -u,--username <arg>    username used for DB connection
+```
+
+#### Example
+
+```bash
+$ hot mongo -n m1  -db petclinic
+```
+
+will add a datasource named `m1` targeting a `localhost` mongodb server. The datasource will connect to the `petclinic` database. 
