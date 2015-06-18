@@ -80,7 +80,7 @@ will add a datasource named `pg1` targeting a `localhost` postgresql server. The
 $ hot pgsql -n pg2 -db petclinic -u dsolimando -p toto -h pg2.hot.be -port 9864
 ```
 
-will add a datasource named `pg2` targeting the remote `pg2.hot.be` postgresql server on the 9864 TCP port. The datasource will connect to the `petclinic` database and conections will be done with the `dsolimando` user and `toto` password.  
+will add a datasource named `pg2` targeting the remote `pg2.hot.be` postgresql server on the 9864 TCP port. The datasource will connect to the `petclinic` database and connections will be done with the `dsolimando` user and `toto` password.  
 
 ```bash
 $ hot pgsql -n pg2 -db petclinic -u dsolimando -p toto -h pg2.hot.be -port 9864 -schema sch1
@@ -103,11 +103,16 @@ hot oracle -n <datasource_name> -u username -sid service -p
  -sid,--service <arg>   Oracle service name or SID
  -u,--username <arg>    username used for DB connection
 ```
-
+#### Example
 
 ```bash
-$ hot oracle    # will add a oracle database to the project
+$ hot oracle -n or1  -u dsolimando -p toto -sid petshop -h or1.hot.be -schema sch1
 ```
+will add a datasource named `or1` targeting the remote `or1.hot.be` oracle server. The datasource will connect to the `petshop` instance and scope statements to the `sch1` database schema. Connections will be done with the `dsolimando` user and `toto` password.  
+
+### DB2
+
+CLI usage
 
 ```bash
 $ hot db2       # will add a db2 database to the project
