@@ -92,8 +92,8 @@ Same as previous command but scoping statements to the `sch1` database schema
 
 CLI usage
 ```
-hot oracle -n <datasource_name> [-h host] [-port port] [-sid
-           service] [-s schema] [-u username] [-p password]
+hot oracle -n <datasource_name> -u username -sid service -p
+           password [-h host] [-port port] [-s schema]
  -h,--host <arg>        Hostname or IP address of DB server (default:
                         localhost)
  -n,--name <arg>        Name of the datasource
