@@ -14,15 +14,29 @@ The following relational databases are currently supported:
 * [DB2](http://www-01.ibm.com/software/data/db2/)
 * [HSQLDB](http://hsqldb.org/)
 
-## Adding databases to a project
+## Adding datasources to a project
 
-In order to add a database to your project, just use the `hot`command line tool
+In order to add a datasource to your project, just use the `hot`command line tool
 
 ```bash
 $ hot <dbtype> -n <db_identifier> 
 ```
 
 where `dbtype` is one of the above RDBM's and `db_identifier` is a unique key that identify the datasource in your project
+
+### Mysql
+
+CLI usage:
+
+```bash
+usage: hot hsqldb -n <datasource_name> [-db database] [-s schema] [-u
+           username] [-p password]
+ -db,--database <arg>   DB to connect to
+ -n,--name <arg>        Name of the datasource
+ -p,--password <arg>    password used for DB connection (default: empty)
+ -s,--schema <arg>      DB schema to connect to
+ -u,--username <arg>    username used for DB connection
+```
 
 
 ```bash
