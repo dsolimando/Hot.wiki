@@ -29,9 +29,8 @@ where `dbtype` is one of the above RDBM's and `db_identifier` is a unique key th
 CLI usage:
 
 ```bash
-hot mysql -n <datasource_name>  [-h host] [-port port] [-db
-           database] [-s schema] [-u username] [-p password]
-
+hot mysql -n <datasource_name> -db database -u username [-h host]
+           [-port port] [-p password]
  -db,--database <arg>   DB to connect to
  -h,--host <arg>        Hostname or IP address of DB server (default:
                         localhost)
@@ -40,10 +39,10 @@ hot mysql -n <datasource_name>  [-h host] [-port port] [-db
  -port,--port <arg>     connection port of DB server (default: 3306)
  -u,--username <arg>    username used for DB connection
 ```
-
+#### Example
 
 ```bash
-$ hot mysql -n db_mysql    # will add a mysql database to the project identified by the db_mysql id
+$ hot mysql -n db_mysql 
 ```
 
 ```bash
