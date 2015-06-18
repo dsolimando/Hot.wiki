@@ -99,6 +99,7 @@ The response will be converted to XML. The returned object must have one of the 
 
 * [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries)
 * a JAXB2 [annoted](https://jaxb.java.net/nonav/2.2.3u1/docs/api/javax/xml/bind/annotation/XmlRootElement.html) Java object
+* a Python [xml.dom Document](http://www.jython.org/docs/library/xml.dom.html#document-objects) object
 * a [Document](https://docs.oracle.com/javase/7/docs/api/org/w3c/dom/Document.html) Java object
 * a plain String object
 * a E4X XML object instance
@@ -160,7 +161,7 @@ will output the following HTTP response body
   <name>Violator</name>
 </album>
 ```
-##### Document Java object
+##### Python xml.dom Document
 
 The same client call and the following Python show
 
