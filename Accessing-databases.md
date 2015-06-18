@@ -16,3 +16,8 @@ The following relational databases are currently supported:
 
 ## Adding databases to a project
 
+In order to add a database to your project, just use the `hot`command line tool
+
+```bash
+hot add <
+```
