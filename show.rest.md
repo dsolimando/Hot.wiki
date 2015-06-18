@@ -70,4 +70,4 @@ The callback return object will be the response sent to the client. Multiple ret
 
 Response conversion will be performed if content negotiation is realized by the client using the `Accept` HTTP header. In absence of header, a basic `toString` transformation will be applied by the framework.
 
-For a more details, go [there](https://github.com/dsolimando/Hot/wiki/The-callback-response) 
+For more details, go [there](https://github.com/dsolimando/Hot/wiki/The-callback-response) 
