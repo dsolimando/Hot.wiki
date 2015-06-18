@@ -183,7 +183,7 @@ rest.get('/albums').then(handleDomXml)
 
 will return this HTTP response body
 
-```
+```xml
 <?xml version="1.0" ?>
 <Album><name>Pornography</name><band>The cure</band></Album>
 ```
