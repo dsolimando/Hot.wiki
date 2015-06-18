@@ -2,8 +2,6 @@ The callback return object will be the response sent to the client. Multiple ret
 
 Response conversion will be performed if content negotiation is realized by the client using the `Accept` HTTP header. In absence of header, a basic `toString` transformation will be applied by the framework.
 
-For more details, go [there](https://github.com/dsolimando/Hot/wiki/The-callback-response) 
-
 ## `Accept application/json`
 
 The response will be converted to JSON. Conversion only succeed if a [Map](http://www.groovy-lang.org/groovy-dev-kit.html#_map_property_notation)/[Object](http://www.w3schools.com/js/js_objects.asp)/[Dictionary](http://www.jython.org/jythonbook/en/1.0/DataTypes.html#dictionaries) is returned from the Groovy/Javascript/Python closure.
