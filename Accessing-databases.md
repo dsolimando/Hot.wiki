@@ -2,5 +2,17 @@ The Hot framework make database access easy. Each show expose a `show.db` object
 
 Accessing multiple databases in the same project is supported. If multiple databases are defined, a `show.db` map is defined. Each map entry targeting a previously defined database.
 
+## Supported databases
+
+Hot framework actually supports some relational databases and `mongodb` databases 
+
+The following relational databases are currently supported:
+
+* [mysql](https://www.mysql.com/) and all his flavors
+* [Postgresql](http://www.postgresql.org/)
+* [Oracle DB](https://www.oracle.com/database/index.html)
+* [DB2](http://www-01.ibm.com/software/data/db2/)
+* [HSQLDB](http://hsqldb.org/)
+
 ## Adding databases to a project
 
