@@ -24,7 +24,7 @@ Each show expose the `show` variable that provide diverse framework functionalit
 
 Each show is executed by the **same and unique thread** meaning you don't have to worry about data corruption and thread synchronization.
 
-Hot apps can obviously be composed of multiple shows. Each show is associated with a single thread. So shows scale naturally on multi-core hardware architectures.
+Hot apps can obviously be composed of multiple shows. As each show is associated with a single thread, shows scale naturally on multi-core hardware architectures.
 
 A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking()` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
 
