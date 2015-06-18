@@ -52,6 +52,22 @@ $ hot mysql -n db_mysql -db petclinic -u dsolimando -h mysql1.hot.be -p 6612
 ```
 will add a datasource named `db_mysql` targeting the remote `mysql1.hot.be` mysql server on the 6612 TCP port. The datasource will connect to the `petclinic` database and conections will be done with the `dsolimando` mysql user.  
 
+### Postgresql
+
+CLI usage
+
+```bash
+hot pgsql -n <datasource_name> [-h host] [-port port] [-db
+           database] [-s schema] [-u username] [-p password]
+ -db,--database <arg>   DB to connect to
+ -h,--host <arg>        Hostname or IP address of DB server (default:
+                        localhost)
+ -n,--name <arg>        Name of the datasource
+ -p,--password <arg>    password used for DB connection (default: empty)
+ -port,--port <arg>     connection port of DB server (default: 5432)
+ -s,--schema <arg>      DB schema to connect to
+ -u,--username <arg>    username used for DB connection
+```
 
 ```bash
 $ hot pgsql -n db_pg       # will add a postgresql database to the project
