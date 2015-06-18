@@ -108,15 +108,42 @@ hot oracle -n <datasource_name> -u username -sid service -p
 ```bash
 $ hot oracle -n or1  -u dsolimando -p toto -sid petshop -h or1.hot.be -schema sch1
 ```
-will add a datasource named `or1` targeting the remote `or1.hot.be` oracle server. The datasource will connect to the `petshop` instance and scope statements to the `sch1` database schema. Connections will be done with the `dsolimando` user and `toto` password.  
+will add a datasource named `or1` targeting the remote `or1.hot.be` oracle server. The datasource will connect to the `petshop` instance and statements will be scoped to to the `sch1` database schema. Connections will be done with the `dsolimando` user and `toto` password.  
+
+##### Warning
+In order to use the oracle datasource, you'll need to add the driver `jar` in the `/lib` folder at the root of your project. 
 
 ### DB2
 
 CLI usage
 
 ```bash
-$ hot db2       # will add a db2 database to the project
+hot db2 -n <datasource_name> -db database -u username [-h host]
+           [-port port] [-s schema] [-p password]
+ -db,--database <arg>   DB to connect to
+ -h,--host <arg>        Hostname or IP address of DB server (default:
+                        localhost)
+ -n,--name <arg>        Name of the datasource
+ -p,--password <arg>    password used for DB connection (default: empty)
+ -port,--port <arg>     connection port of DB server (default: 50000)
+ -s,--schema <arg>      DB schema to connect to
+ -u,--username <arg>    username used for DB connection
 ```
+
+#### Examples
+
+```bash
+$ hot db2 -n ibm1 -db petshop -u dsolimando
+```
+will add a datasource named `ibm1` targeting a `localhost` db2 server. The datasource will connect to the `petclinic` database. Connections will be done with the `dsolimando` user. 
+
+```bash
+$ hot db2 -n ibm1 -db petshop -u dsolimando -p toto -h db2.hot.be -port 25000 -schema sch1
+```
+will add a datasource named `ibm1` targeting the remote `db2.hot.be` db2 server instance. The datasource will connect to the `petshop` database and statements will be scoped to the `sch1` database schema. Connections will be done with the `dsolimando` user and `toto` password.  
+
+##### Warning
+In order to use the db2 datasource, you'll need to add the driver `jar` in the `/lib` folder at the root of your project.
 
 ```bash
 $ hot hsqldb    # will add a hsqldb database to the project
