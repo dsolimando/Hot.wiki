@@ -10,7 +10,7 @@ Shows let you
 
 ## The `show` object
 
-A show has the `show` variable that exposes framework functionalities to the developper
+Each show expose the `show` variable that provide diverse framework functionalities to the developper
 * `show.rest` object for creating **REST endpoints**
 * `show.websocket` object for creating **web sockets**
 * `show.db` map of objects for querying pre-configured databases
