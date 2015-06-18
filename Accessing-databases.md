@@ -88,6 +88,23 @@ $ hot pgsql -n pg2 -db petclinic -u dsolimando -p toto -h pg2.hot.be -port 9864 
 
 Same as previous command but scoping statements to the `sch1` database schema
 
+### Oracle
+
+CLI usage
+```
+hot oracle -n <datasource_name> [-h host] [-port port] [-sid
+           service] [-s schema] [-u username] [-p password]
+ -h,--host <arg>        Hostname or IP address of DB server (default:
+                        localhost)
+ -n,--name <arg>        Name of the datasource
+ -p,--password <arg>    password used for DB connection (default: empty)
+ -port,--port <arg>     connection port of DB server (default: 1521)
+ -s,--schema <arg>      DB schema to connect to
+ -sid,--service <arg>   Oracle service name or SID
+ -u,--username <arg>    username used for DB connection
+```
+
+
 ```bash
 $ hot oracle    # will add a oracle database to the project
 ```
