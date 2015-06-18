@@ -19,5 +19,21 @@ The following relational databases are currently supported:
 In order to add a database to your project, just use the `hot`command line tool
 
 ```bash
-hot add <
+$ hot mysql # will add a mysql database to the project
+```
+
+```bash
+$ hot pgsql # will add a postgresql database to the project
+```
+
+```bash
+$ hot oracle # will add a oracle database to the project
+```
+
+```bash
+$ hot db2 # will add a db2 database to the project
+```
+
+```bash
+$ hot hsqldb # will add a hsqldb database to the project
 ```
