@@ -3,3 +3,4 @@
 * [Concept of Show](https://github.com/dsolimando/Hot/wiki/Concept-of-Show)
     * [show.rest](https://github.com/dsolimando/Hot/wiki/show.rest)
           * [The Request object](https://github.com/dsolimando/Hot/wiki/The-Request-object)
+          * [The callback response](https://github.com/dsolimando/Hot/wiki/The-callback-response)
