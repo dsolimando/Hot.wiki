@@ -28,9 +28,9 @@ Hot apps can obviously be composed of multiple shows. As each show is associated
 
 A mentioned early, blocking code can be delegated to a special thread pool with the help of the `show.blocking()` method. This avoid the show thread to be blocked in case you use external existing blocking API's 
 
-## Deferred
+## Promises
 
-Shows being single threaded, Hot API's are non blocking. Each api call return a JQuery like [**deferred**](http://api.jquery.com/category/deferred-object/) object. Deferred objects are useful because they avoid callback hell specific to async programming.
+Shows being single threaded, Hot API's are non blocking. Each api call return a JQuery like [**promise**](http://api.jquery.com/category/deferred-object/) object. Promises are useful because they avoid callback hell specific to async programming.
 
 ## Closures
 
