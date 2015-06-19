@@ -1,1 +1,1 @@
-Once a datasource has been added to your project
+Once datasource(s) has been [added](https://github.com/dsolimando/Hot/wiki/Accessing-databases#adding-datasources-to-a-project) to your project, It's time to access in your shows
