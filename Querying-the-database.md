@@ -31,7 +31,7 @@ show.db.pets.find()                         // Access the pets table
 show.db.getCollection('owners').find()      // Access the owners table
 ```
 ```python
-show.db.vets.find()                         // Access the vets table
+show.db.vets.find()                         # Access the vets table
 ```
 
 ### Retrieving data
