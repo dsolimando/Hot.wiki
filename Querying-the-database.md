@@ -63,34 +63,37 @@ For the request to be effective, the `promise()` method must be called on the `c
 ##### Examples
 
 ```groovy
-db.owners.find().promise()          // Return a promise for all the data of the 'owners' table
+db.owners.find().promise()          
 ```
+Return a promise for all the data of the 'owners' table
 
 ```groovy
-db.owners.find([id:6]).promise()   // Return a promise for owner having id equal to 6
+db.owners.find([id:6]).promise()
 ```
+Return a promise for owner having id equal to 6
 
 ```groovy
-db.owners.find([name:'John']).promise()   // Return a promise for owners having 'John' as name
+db.owners.find([name:'John']).promise()
 ```
-
+Return a promise for owners having 'John' as name
 ```groovy
 db.owners.find([name:'John'])
          .sort([id:-1])
-         .promise()   // Return a promise for owners having 'John' as name and sort results descending
+         .promise()
 ```
-
+Return a promise for owners having 'John' as name and sort results descending
 ```groovy
 db.owners.find([name:'John'])
          .sort([id:-1])
          .limit(4)
-         .promise()   // Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4
+         .promise()
 ```
-
+Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4
 ```groovy
 db.owners.find([name:'John'])
          .sort([id:-1])
          .limit(4)
          .skip(2)
-         .promise()   // Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
+         .promise()
 ```
+ Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
