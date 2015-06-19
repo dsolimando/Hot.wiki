@@ -15,4 +15,8 @@ You will be able to access that database whether through `show.db` or `show.db('
 
 Adding more than one datasource and using `show.db`object will raise an exception.
 
-# Retrieving data
+# Querying data
+
+The `show.db` object expose a powerful API for retrieving data of your database. This API is unique and portable across all your datasources independently of the SGBD system. 
+
+The API is highly inspired by the [Mongo CRUD API](http://docs.mongodb.org/manual/applications/crud/). It let your operate the vast majority of CRUD tasks needed for developing modern REST (micro)services.
