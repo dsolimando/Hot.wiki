@@ -21,7 +21,7 @@ The API is highly inspired by the [Mongo CRUD API](http://docs.mongodb.org/manua
 
 ### Targeting a table or a collection
 
-Querying databases is done through tables or collections depending of the database. Targeting a table or a collection is done through the `show.db` object via the table/collection name. Each table/collection is a field of the db object
+Querying databases is done through tables or collections depending of the database. Targeting a table or a collection in a `show` is done through the `show.db` object via the table/collection name. Each table/collection is a collection object of the db object.
 
 #### Examples
 ```groovy
@@ -31,9 +31,34 @@ show.db.pets.find()                         // Access the pets table
 show.db.getCollection('owners').find()      // Access the owners table
 ```
 ```python
-show.db.vets.find()                         # Access the vets table
+show.db.vets.find()                         #  Access the vets table
 ```
 
-### Retrieving data
+### Querying the database
 
-In order to execute read queries to the database, just call 
+In order to execute queries to the database, just call one of the following querying methods on the collection object:
+* `find()`
+* `count()
+* `update()`
+* `remove()`
+* `insert()`
+* `drop()`
+
+Excepted find(), All query methods are non blocking and returns a Promise object.   
+
+#### Retrieving data
+
+In Hot, the db.collection.find() method retrieves documents from a table/collection. The `db.collection.find()` method returns a cursor to the retrieved data.
+
+The cursor object has the following methods
+* `count()`
+* `limit()`
+* `skip()`
+* `sort()`
+
+For a detailed description, please read the excellent [MongoDB doc](http://docs.mongodb.org/manual/tutorial/query-documents/)
+
+For the request to be effective, the `promise()` method must be called on the `cursor` object. This will trigger the DB request in a non blocking manner and return a Promise (See here for dealing with promises).
+
+##### Examples
+
