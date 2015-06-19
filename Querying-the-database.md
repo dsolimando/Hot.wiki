@@ -15,8 +15,25 @@ You will be able to access that database whether through `show.db` or `show.db('
 
 Adding more than one datasource and using `show.db`object will raise an exception.
 
-# Querying data
-
 The `show.db` object expose a powerful API for retrieving data of your database. This API is unique and portable across all your datasources independently of the SGBD system. 
 
 The API is highly inspired by the [Mongo CRUD API](http://docs.mongodb.org/manual/applications/crud/). It let your operate the vast majority of CRUD tasks needed for developing modern REST (micro)services.
+
+### Targeting a table or a collection
+
+Querying databases is done through tables or collections depending of the database. Targeting a table or a collection is done through the `show.db` object via the table/collection name. Each table/collection is a field of the db object
+
+#### Examples
+```groovy
+show.db.pets.find()                         // Access the pets table
+```
+```javascript
+show.db.getCollection('owners').find()      // Access the owners table
+```
+```python
+show.db.vets.find()                         // Access the vets table
+```
+
+### Retrieving data
+
+In order to execute read queries to the database, just call 
