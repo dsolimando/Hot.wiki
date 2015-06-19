@@ -55,6 +55,7 @@ The cursor object has the following methods
 * `limit()`
 * `skip()`
 * `sort()`
+* `promise()`
 
 For a detailed description, please read the excellent [MongoDB doc](http://docs.mongodb.org/manual/tutorial/query-documents/)
 
