@@ -76,18 +76,21 @@ db.owners.find([name:'John']).promise()   // Return a promise for owners having 
 
 ```groovy
 db.owners.find([name:'John'])
-         .sort([id:-1]).promise()   // Return a promise for owners having 'John' as name and sort results descending
-```
-
-```groovy
-db.owners.find([name:'John'])
          .sort([id:-1])
-         .limit(4).promise()   // Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4
+         .promise()   // Return a promise for owners having 'John' as name and sort results descending
 ```
 
 ```groovy
 db.owners.find([name:'John'])
          .sort([id:-1])
          .limit(4)
-         .skip(2).promise()   // Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
+         .promise()   // Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4
+```
+
+```groovy
+db.owners.find([name:'John'])
+         .sort([id:-1])
+         .limit(4)
+         .skip(2)
+         .promise()   // Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
 ```
