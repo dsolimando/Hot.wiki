@@ -61,7 +61,7 @@ For a detailed description, please read the excellent [MongoDB doc](http://docs.
 
 For the request to be effective, the `promise()` method must be called on the `cursor` object. This will trigger the DB request in a non blocking manner and return a Promise (See here for dealing with promises).
 
-##### Examples
+##### Examples (in Groovy)
 
 ```groovy
 db.owners.find().promise()          
