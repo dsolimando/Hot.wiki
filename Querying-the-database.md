@@ -38,7 +38,7 @@ show.db.vets.find()                         #  Access the vets table
 
 In order to execute queries to the database, just call one of the following querying methods on the collection object:
 * `find()`
-* `count()
+* `count()`
 * `update()`
 * `remove()`
 * `insert()`
@@ -67,5 +67,9 @@ db.owners.find().promise()          // Return a promise for all the data of the 
 ```
 
 ```groovy
-db..owners.find([id:6]).promise()   // Return a promise for owner having id equal to 6
+db.owners.find([id:6]).promise()   // Return a promise for owner having id equal to 6
+```
+
+```groovy
+db.owners.find([name:'John']).promise()   // Return a promise for owners having 'John' as name
 ```
