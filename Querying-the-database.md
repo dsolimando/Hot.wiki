@@ -14,3 +14,5 @@ You will be able to access that database whether through `show.db` or `show.db('
 #### Warning
 
 Adding more than one datasource and using `show.db`object will raise an exception.
+
+# Retrieving data
