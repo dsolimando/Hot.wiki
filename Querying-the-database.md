@@ -62,3 +62,10 @@ For the request to be effective, the `promise()` method must be called on the `c
 
 ##### Examples
 
+```groovy
+db.owners.find().promise()          // Return a promise for all the data of the 'owners' table
+```
+
+```groovy
+db..owners.find([id:6]).promise()   // Return a promise for owner having id equal to 6
+```
