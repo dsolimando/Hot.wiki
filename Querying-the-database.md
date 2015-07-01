@@ -1,6 +1,6 @@
 Once datasource(s) has been [added](https://github.com/dsolimando/Hot/wiki/Accessing-databases#adding-datasources-to-a-project) to your project, It's time to access it in your [shows](https://github.com/dsolimando/Hot/wiki/Concept-of-Show).
 
-As mentioned earlier, accessing your databases is done through the datasources added to your project. Datasources are accessible through the `show.db(dbname)` method or directly through the `show.db` object if only one datasource has been added. 
+As mentioned earlier, database access is done through the datasources added to your project. Datasources are accessible through the `show.db(dbname)` method or directly through the `show.db` object if only one datasource has been added. 
 
 ### Example
 
