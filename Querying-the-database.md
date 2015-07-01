@@ -59,7 +59,7 @@ The cursor object has the following methods
 
 For a detailed description, please read the excellent [MongoDB doc](http://docs.mongodb.org/manual/tutorial/query-documents/)
 
-In order to effectively request the database, the `promise()` method must be called on the `cursor` object. This will trigger the DB request in a non blocking manner and return a Promise (See here for dealing with promises).
+In order to effectively request the database, the `promise()` method must be called on the `cursor` object. This will trigger the DB request in a non blocking manner and return a Promise (See here for how to deal with promises).
 
 ##### Examples (in Groovy)
 
