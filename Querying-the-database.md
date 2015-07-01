@@ -21,7 +21,7 @@ The API is highly inspired by the [Mongo CRUD API](http://docs.mongodb.org/manua
 
 ### Targeting a table or a collection
 
-Querying databases is done through tables or collections depending of the database. Targeting a table or a collection in a `show` is done through the `show.db` object via the table/collection name. Each table/collection is a collection object of the db object.
+Querying databases is done through tables or collections depending of the database system. Targeting a table or a collection in a `show` is done through the `show.db` object via the table/collection name. Each table/collection is a collection object of the db object.
 
 #### Examples
 ```groovy
