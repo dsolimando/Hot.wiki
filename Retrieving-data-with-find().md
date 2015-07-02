@@ -51,7 +51,7 @@ db.owners.find([name:'John'])
 
 ### Handling the promise
 
-Like explained in the Promise section, the Promise object implements the `done()`,`fail()`,`then()` methods.
+Like explained in the [Hot promises](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot), the Promise object implements the `done()`,`fail()`,`then()` methods.
 
 In order to handle the query results, just pass a callback to either the `done()` or the `then()` methods.
 
