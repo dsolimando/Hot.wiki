@@ -72,17 +72,17 @@ The `{ results -> }` callback receives a List/Array/list depending of the used p
 
 <table>
 <th>id</th><th>name</th><th>age</th>
-<tr><td>1</td><td>Peter</td><td>Hook</td></tr>
-<tr><td>2</td><td>ian</td><td>Curtis</td></tr>
+<tr><td>1</td><td>Peter</td><td>22</td></tr>
+<tr><td>2</td><td>Ian</td><td>23</td></tr>
 </table>
 </table>
 
 
  ```groovy
-db.owners.find().promise().done { owners ->
-   owners.each { owner ->      // Iterate to rown results
-     println owner.name        // 'name' column of the row
-     println owber.age         // 'age' column of the row
+db.crew.find().promise().done { crew ->
+   crew.each {              // Iterate to rown results
+     println it.name        // Peter, Ian
+     println it.age         // 22,23
    }
 }
 ```
