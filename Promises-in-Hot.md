@@ -30,8 +30,7 @@ rest.get('/search').then { req ->
   def q = req.requestParams.q[0],
   def r = []
 
-  show.http([url: 'https://google.com?q=${q}'])
-    .then { results ->
+  show.http([url: 'https://google.com?q=${q}']).then { results ->
     r.google = results
   }.then {
      show.db.data.find([description: [$like:'%q%']])
