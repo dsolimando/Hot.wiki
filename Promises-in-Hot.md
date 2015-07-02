@@ -24,14 +24,17 @@ String state();
 
 When implementing REST endpoints in shows, It's possible to return promises of data in place of direct data. This allow you to construct complex asynchronous workflows including DB calls, HTTP calls and data manipulations.
 
-### Example
+### Example1
+
+The following code implements a search service that aggregate Google data and DB data. This code is single threaded and non blocking.
+ 
 ```groovy
 rest.get('/search').then { req ->
   def q = req.requestParams.q[0],
   def r = []
 
   show.http([url: 'https://google.com?q=${q}']).then { results ->
-    r.google = results
+    r.google = extract(results)
   }.then {
      show.db.data.find([description: [$like:'%q%']])
   }.then { dbResults ->
@@ -40,4 +43,18 @@ rest.get('/search').then { req ->
   }
 }
 ```
+
+### Example 2
+
+The following code implements a hard blocking computational task exposed as a REST endpoint
+
+```javascript
+rest.post('/compute').then(function(request) {
+  var data = request.requestBody
+
+  return show.blocking(function(data) {
+     hardblockingTask(data)
+  })
+})
+```  
 
