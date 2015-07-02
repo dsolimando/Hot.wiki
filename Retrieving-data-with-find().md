@@ -55,7 +55,7 @@ Like explained in the Promise section, the Promise object implements the `done()
 
 In order to handle the query results, just pass a callback to either the `done()` or the `then()` methods.
 
-##### Examples
+##### Example
 
 ```groovy
 db.owners.find([name:'John']).promise().done { results ->
