@@ -98,3 +98,22 @@ db.owners.find([name:'John'])
          .promise()
 ```
  Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
+
+#### Handling the promise
+
+Like explained int the Promise section, the Promise object implements the following methods `done()`,`fail()`,`,`then()`,... In order to handle the query results, just pass a callback to either the `done()`method or the `then()` method depending of what you are going to to with it.
+
+##### Examples
+
+```groovy
+db.owners.find([name:'John']).promise().done { results ->
+  print results.size()       // Number of results
+  print results[0].name      // John
+}
+```
+
+#### The promise callback object
+
+Depending of the kind of query, the promise callback object will change. 
+
+##### `
