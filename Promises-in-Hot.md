@@ -22,7 +22,7 @@ String state();
 
 ## Promise in shows
 
-When implementing REST endpoints in shows, It's possible to return promises of data in place of direct data. This allow you to construct complex asynchronous workflows including DB calls, HTTP calls and data manipulations.
+When implementing [REST endpoints](https://github.com/dsolimando/Hot/wiki/Writing-RESTful-services) in shows, It's possible to return promises of data in place of direct data. This allow you to construct complex asynchronous workflows including DB calls, HTTP calls and data manipulations.
 
 ### Example1
 
