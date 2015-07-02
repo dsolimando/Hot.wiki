@@ -48,6 +48,6 @@ Excepted find(), All query methods are non blocking and returns a Promise object
 
 #### Retrieving data
 
-In Hot, the db.collection.find() method retrieves documents from a table/collection. The `db.collection.find()` method returns a cursor to the retrieved data.
+In Hot, the `db.collection.find()` method retrieves documents from a table/collection. It returns a cursor pointing to the retrieved data.
 
 More details [here](https://github.com/dsolimando/Hot/wiki/Retrieving-data-with-find%28%29)
