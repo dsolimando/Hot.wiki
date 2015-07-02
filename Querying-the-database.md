@@ -101,7 +101,7 @@ db.owners.find([name:'John'])
 
 #### Handling the promise
 
-Like explained int the Promise section, the Promise object implements the following methods `done()`,`fail()`,`then()` ,... 
+Like explained int the Promise section, the Promise object implements the following methods `done()`,`fail()`,`then()`.
 
 In order to handle the query results, just pass a callback to either the `done()`method or the `then()` method depending of what you are going to to with it.
 
