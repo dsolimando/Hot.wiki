@@ -1,4 +1,4 @@
-In Hot, the db.collection.find() method retrieves documents from a table/collection. The `db.collection.find()` method returns a cursor to the retrieved data.
+In Hot, the `db.collection.find()` method retrieves documents from a table/collection. It returns a cursor to the retrieved data.
 
 The cursor object has the following methods
 * `count()`
