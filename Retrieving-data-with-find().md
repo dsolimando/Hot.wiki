@@ -92,9 +92,9 @@ db.crew.find().promise().done { crew ->
 ##### Javascript
  ```javascript
 db.crew.find().promise().done (function(crew) { 
-   crew.forEach(function(it) {              // Iterate to rown results
-     hrint(it.name)        // Peter, Ian
-     hrint(it.age)         // 22,23
+   crew.forEach(function(it) {       // Iterate to rown results
+     hprint(it.name)                 // Peter, Ian
+     hprint(it.age)                  // 22,23
    })
 })
 ```
