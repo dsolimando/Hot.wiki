@@ -37,6 +37,7 @@ rest.get('/search').then { req ->
      show.db.data.find([description: [$like:'%q%']])
   }.then { dbResults ->
     r.db = dbResults 
+    r
   }
 }
 ```
