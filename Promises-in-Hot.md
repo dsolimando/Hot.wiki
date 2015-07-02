@@ -6,7 +6,7 @@ The following API's are concerned:
 * the `show.blobking()` method
 
 The promise object implement a JQuery like [interface](http://api.jquery.com/category/deferred-object/)
-```java
+```groovy
 Promise then(doneCallback);
 Promise then(doneCallback, failCallback);
 Promise then(doneCallback, failCallback, progressClosure);
