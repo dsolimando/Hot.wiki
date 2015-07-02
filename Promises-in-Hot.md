@@ -53,7 +53,7 @@ rest.post('/compute').then(function(request) {
   var data = request.requestBody
 
   return show.blocking(function(data) {
-     hardblockingTask(data)
+     return hardBlockingTask(data)
   })
 })
 ```  
