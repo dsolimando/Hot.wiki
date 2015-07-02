@@ -69,6 +69,7 @@ db.owners.find([name:'John']).promise().done { results ->
 The `{ results -> }` callback receives a List/Array/list depending of the used programming language (Groovy/Javascript/Python). That list contains the query results as Map/Object/Dictionary objects. Each object is mapped to a DB row in SGBD systems or a mongodb document.
 
 #### Example
+Given the following table:
 
 <table>
 <th>id</th><th>name</th><th>age</th>
@@ -78,6 +79,7 @@ The `{ results -> }` callback receives a List/Array/list depending of the used p
 </table>
 
 
+##### Groovy
  ```groovy
 db.crew.find().promise().done { crew ->
    crew.each {              // Iterate to rown results
@@ -87,4 +89,12 @@ db.crew.find().promise().done { crew ->
 }
 ```
 
-Each contains
+##### Javascript
+ ```groovy
+db.crew.find().promise().done (function(crew) { 
+   crew.forEach(function(it) {              // Iterate to rown results
+     hrint(it.name)        // Peter, Ian
+     hrint(it.age)         // 22,23
+   })
+})
+```
