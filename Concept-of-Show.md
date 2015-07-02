@@ -32,6 +32,8 @@ A mentioned early, blocking code can be delegated to a special thread pool with 
 
 Shows being single threaded, Hot API's are non blocking. Each api call return a JQuery like [**promise**](http://api.jquery.com/category/deferred-object/) object. Promises are useful because they avoid callback hell specific to async programming.
 
+More on promises [here](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot)
+
 ## Closures
 
 Closures are a central concept of Hot applications and are supported by all languages supported by the framework. Code snippets executed asynchronously are written inside a closure.
