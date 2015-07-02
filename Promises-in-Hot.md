@@ -1,6 +1,8 @@
 [Promise/Deferred](https://en.wikipedia.org/wiki/Futures_and_promises) is a central construct in Hot framework. Major Hot API's return promises of results allowing to write synchronous code that will be executed asynchronously and avoid the well known callback hell.
 
-The following API's return promises:
+The promise object implement a JQuery like [interface](http://api.jquery.com/category/deferred-object/).
+
+The following API's are concerned:
 * DB api
 * HTTP client api
-* the `show.blobking()` method 
+* the `show.blobking()` method
