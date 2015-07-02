@@ -92,9 +92,19 @@ db.crew.find().promise().done { crew ->
 ##### Javascript
  ```javascript
 db.crew.find().promise().done (function(crew) { 
-   crew.forEach(function(it) {       // Iterate to rown results
+   crew.forEach(function(it) {       // Iterate to row results
      hprint(it.name)                 // Peter, Ian
      hprint(it.age)                  // 22,23
    })
 })
+```
+
+##### Python
+ ```python
+def handleResults(crew):
+   for people in crew:        # Iterate to rows
+      print people.name       # Peter, Ian
+      print people.age        # 22,23
+
+db.crew.find().promise().done(handleResults)
 ```
