@@ -90,7 +90,7 @@ db.crew.find().promise().done { crew ->
 ```
 
 ##### Javascript
- ```groovy
+ ```javascript
 db.crew.find().promise().done (function(crew) { 
    crew.forEach(function(it) {              // Iterate to rown results
      hrint(it.name)        // Peter, Ian
