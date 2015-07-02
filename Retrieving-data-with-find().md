@@ -1,1 +1,69 @@
-sdsd
+In Hot, the db.collection.find() method retrieves documents from a table/collection. The `db.collection.find()` method returns a cursor to the retrieved data.
+
+The cursor object has the following methods
+* `count()`
+* `limit()`
+* `skip()`
+* `sort()`
+* `promise()`
+
+For a detailed description, please read the excellent [MongoDB doc](http://docs.mongodb.org/manual/tutorial/query-documents/)
+
+In order to effectively request the database, the `promise()` method must be called on the `cursor` object. This will trigger the DB request in a non blocking manner and return a [Promise](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot) object.
+
+##### Examples (in Groovy)
+
+```groovy
+db.owners.find().promise()          
+```
+Return a promise for all the data of the 'owners' table
+
+```groovy
+db.owners.find([id:6]).promise()
+```
+Return a promise for owner having id equal to 6
+
+```groovy
+db.owners.find([name:'John']).promise()
+```
+Return a promise for owners having 'John' as name
+```groovy
+db.owners.find([name:'John'])
+         .sort([id:-1])
+         .promise()
+```
+Return a promise for owners having 'John' as name and sort results descending
+```groovy
+db.owners.find([name:'John'])
+         .sort([id:-1])
+         .limit(4)
+         .promise()
+```
+Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4
+```groovy
+db.owners.find([name:'John'])
+         .sort([id:-1])
+         .limit(4)
+         .skip(2)
+         .promise()
+```
+ Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
+
+#### Handling the promise
+
+Like explained int the Promise section, the Promise object implements the following methods `done()`,`fail()`,`then()`.
+
+In order to handle the query results, just pass a callback to either the `done()` or the `then()` methods.
+
+##### Examples
+
+```groovy
+db.owners.find([name:'John']).promise().done { results ->
+  print results.size()       // Number of results
+  print results[0].name      // John
+}
+```
+
+#### The promise callback object
+
+Depending of the kind of query, the promise callback object will change. 
