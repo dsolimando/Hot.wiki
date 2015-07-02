@@ -21,3 +21,21 @@ String state();
 ```
 
 ## Promise in shows
+
+When implementing REST endpoints in shows, It's possible to return promises of data in place of direct data. This allow you to construct complex asynchronous workflows including DB calls, HTTP calls and data manipulations.
+
+### Example
+```groovy
+rest.get('/search').then { req ->
+  def q = req.requestParams.q[0],
+  def r = []
+
+  show.http([url: 'https://google.com?q=${q}'])
+      .then { results ->
+      r.google = results
+  }.then {
+     show.db.data.find([description: [$like:'%q%']])
+  }
+}
+```
+
