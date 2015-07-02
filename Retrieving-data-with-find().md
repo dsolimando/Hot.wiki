@@ -49,7 +49,7 @@ db.owners.find([name:'John'])
 ```
  Return a promise for owners having 'John' as name and sort results descending and limit the number of results to 4 and skip the first twos
 
-#### Handling the promise
+### Handling the promise
 
 Like explained int the Promise section, the Promise object implements the `done()`,`fail()`,`then()` methods.
 
@@ -64,6 +64,6 @@ db.owners.find([name:'John']).promise().done { results ->
 }
 ```
 
-#### The promise callback object
+### The promise callback object
 
 Depending of the kind of query, the promise callback object will change. 
