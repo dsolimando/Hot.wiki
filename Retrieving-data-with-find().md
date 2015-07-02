@@ -71,10 +71,12 @@ The `{ results -> }` callback receives a List/Array/list depending of the used p
 #### Example
 
 <table>
-<thead>
-<th>name</th><th>age</th>
-</thead>
+<th>id</th><th>name</th><th>age</th>
+<tr><td>1</td><td>Peter</td><td>Hook</td></tr>
+<tr><td>2</td><td>ian</td><td>Curtis</td></tr>
 </table>
+</table>
+
 
  ```groovy
 db.owners.find().promise().done { owners ->
