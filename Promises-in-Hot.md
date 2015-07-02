@@ -19,3 +19,5 @@ Promise always (alwaysCalledCallback);
 	
 String state();
 ```
+
+## Promise in shows
