@@ -64,6 +64,25 @@ db.owners.find([name:'John']).promise().done { results ->
 }
 ```
 
-### The promise callback object
+### The promise callback argument
 
-Depending of the kind of query, the promise callback object will change. 
+The `{ results -> }` callback receives a List/Array/list depending of the used programming language (Groovy/Javascript/Python). That list contains the query results as Map/Object/Dictionary objects. Each object is mapped to a DB row in SGBD systems or a mongodb document.
+
+#### Example
+
+<table>
+<thead>
+<th>name</th><th>age</th>
+</thead>
+</table>
+
+ ```groovy
+db.owners.find().promise().done { owners ->
+   owners.each { owner ->      // Iterate to rown results
+     println owner.name        // 'name' column of the row
+     println owber.age         // 'age' column of the row
+   }
+}
+```
+
+Each contains
