@@ -9,7 +9,7 @@ The kind of applications are
 * Integrations apps
 * scheduled tasks
 
-Hot provide simple api's for dealing with databases (SQL/NOSQL), security and external HTTP api's.
+Hot provides simple api's for dealing with databases (SQL/NOSQL), security and external HTTP api's.
 
 Apps developed with Hot share the following characteristics:
 * coded with a dynamic language
