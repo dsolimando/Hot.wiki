@@ -8,7 +8,7 @@ Here is the list of the supported applications servers:
 In order to deploy your Hot app, just create a `war` file using the Hot cli
 
 bash```
-    $ hot war
+$ hot war
 ```
 
 and deploy into your application server.
