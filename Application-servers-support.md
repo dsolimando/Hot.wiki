@@ -11,4 +11,4 @@ In order to deploy your Hot app, just create a `war` file using the Hot cli
 $ hot war
 ```
 
-This will generate a `war` file into your project `.build` you can deploy into your application server of choice.
+This will generate a `war` file into your project `.build` directory that you can deploy into your application server of choice.
