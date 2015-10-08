@@ -29,7 +29,7 @@ The promise implements the following methods
   * `error` the Java Exception thrown by the client
   * `errorMessage`  is a string representation of the exception
 
-* `done(data, textStatus, response)` has the same signature as the `done` method.
+* `then(data, textStatus, response)` has the same signature as the `done` method.
 
 # Examples
 
