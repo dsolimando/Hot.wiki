@@ -12,4 +12,4 @@ The following parameters are supported:
 
 It supports an additional parameter `processRequestData` that allow to control the automatic conversion of sent data payloads.
 
-The method response is a deferred object. 
+The returned object is a response [promise](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot). 
