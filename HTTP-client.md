@@ -10,6 +10,6 @@ The following parameters are supported:
 * `password`
 * `processData`
 
-It supports an additional parameter `processRequestData` that allow to control the automatic conversion of sent data payloads.
+It supports an additional parameter `processRequestData` allowing to control the automatic conversion of sent data payloads based on `Content-type` HTTP header.
 
 The returned object is a response [promise](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot). 
