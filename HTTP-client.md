@@ -9,3 +9,7 @@ The following parameters are supported:
 * `username`
 * `password`
 * `processData`
+
+It supports an additional parameter `processRequestData` that allow to control the automatic conversion of sent data payloads.
+
+The method response is a deferred object. 
