@@ -31,7 +31,7 @@ def options = [
   ]
 ]
 
-show.http(options).then { response ->
-  return response.body
+show.http(options).then { data, textStatus, response ->
+  return data
 }
 ```
