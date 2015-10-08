@@ -17,7 +17,13 @@ The returned object is a response [promise](https://github.com/dsolimando/Hot/wi
 The promise implements the following methods
 
 * `done(data, textStatus, response)` where 
-  * `data` is the response payload  automatically deserialised based on the response `Content-type`  
+  * `data` is the response payload  automatically deserialised based on the response `Content-type` 
+  * `textStatus` is the text representation of the HTTP response status (OK, NOT_FOUND,...)
+  * `response` is an Map/Object/Dictionary containing the following properties:
+     * `statusCode`  the HTTP response status
+     * `encoding` the payload encoding
+     * `contentType` the content type of the payload
+     * `headers` the response HTTP headers
 
 # Examples
 
