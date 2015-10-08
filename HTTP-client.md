@@ -13,3 +13,21 @@ The following parameters are supported:
 It supports an additional parameter `processRequestData` allowing to control the automatic conversion of sent data payloads based on `Content-type` HTTP header.
 
 The returned object is a response [promise](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot). 
+
+# Examples
+
+## Groovy example
+
+```Groovy
+def options = [
+  url: 'http://localhost:8080/test',
+  type: 'GET',
+  headers:[
+    'Content-type':"application/x-www-form-urlencoded"
+  ],
+  data:[
+    name:'Damien',
+    age:8
+  ]
+]
+```
