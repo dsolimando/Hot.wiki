@@ -9,3 +9,4 @@
         * [Retrieving data](https://github.com/dsolimando/Hot/wiki/Retrieving-data-with-find%28%29)
 * [Hot Promises](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot)
 * [JEE Application servers support](https://github.com/dsolimando/Hot/wiki/Application-servers-support)
+* [HTTP Client](https://github.com/dsolimando/Hot/wiki/HTTP-client)
