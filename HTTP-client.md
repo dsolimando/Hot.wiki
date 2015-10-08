@@ -1,1 +1,1 @@
-hot.http method
+`show.http` method exposes a JQuery like HTTP client ([`$.ajax({...})`](http://api.jquery.com/jquery.ajax/))
