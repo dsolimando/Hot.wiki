@@ -25,6 +25,12 @@ The promise implements the following methods
      * `contentType` the content type of the payload
      * `headers` the response HTTP headers
 
+* `fail(error, errorMessage,)` where 
+  * `error` the Java Exception thrown by the client
+  * `errorMessage`  is a string representation of the exception
+
+* `done(data, textStatus, response)` has the same signature as the `done` method.
+
 # Examples
 
 ## Groovy example
