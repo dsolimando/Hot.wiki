@@ -12,7 +12,7 @@ The following parameters are supported as options:
 
 The following additional parameters are supported
 
-* `processRequestData` allowing to control the automatic conversion of sent data payloads based on `Content-type` HTTP header.
+* `processResponse` allowing to control the automatic conversion of response payloads based on `Content-type` HTTP header.
 
 
 ## The method response
@@ -36,14 +36,14 @@ The promise implements the following methods
 
 * `then(data, textStatus, response)` has the same signature as the `done` method.
 
-## Examples
+## Groovy Examples
 
-### Groovy example
+### HTTP POST method with `form-urlencoded` payload
 
 ```Groovy
 def options = [
   url: 'http://localhost:8080/test',
-  type: 'GET',
+  type: 'POST',
   headers:[
     'Content-type':"application/x-www-form-urlencoded"
   ],
@@ -55,6 +55,26 @@ def options = [
 
 show.http(options).then { data, textStatus, response ->
   return data
+}
+```
+
+### HTTP POST method with JSON payload
+
+```Groovy
+def options = [
+  url: 'http://localhost:8080/test',
+  type: 'POST',
+  headers:[
+    'Content-type':"application/json
+  ],
+  data:[
+    name:'Damien',
+    age:8
+  ]
+]
+
+show.http(options).then { data, textStatus, response ->
+  return data.name + " " + data.age
 }
 ```
 
