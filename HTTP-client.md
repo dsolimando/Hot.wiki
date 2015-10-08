@@ -58,7 +58,7 @@ show.http(options).then { data, textStatus, response ->
 }
 ```
 
-### HTTP POST method with JSON payload
+### HTTP POST method with `JSON` payload
 
 ```Groovy
 def options = [
