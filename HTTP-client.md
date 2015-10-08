@@ -14,6 +14,11 @@ It supports an additional parameter `processRequestData` allowing to control the
 
 The returned object is a response [promise](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot). 
 
+The promise implements the following methods
+
+* `done(data, textStatus, response)` where 
+**`data` is the response payload  automatically deserialised based on the response `Content-type`  
+
 # Examples
 
 ## Groovy example
