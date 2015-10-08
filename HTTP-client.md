@@ -12,6 +12,8 @@ The following parameters are supported:
 
 It supports an additional parameter `processRequestData` allowing to control the automatic conversion of sent data payloads based on `Content-type` HTTP header.
 
+## The returned object
+
 The returned object is a response [promise](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot). 
 
 The promise implements the following methods
