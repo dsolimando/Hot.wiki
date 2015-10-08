@@ -30,4 +30,8 @@ def options = [
     age:8
   ]
 ]
+
+show.http(options).then { response ->
+  return response.body
+}
 ```
