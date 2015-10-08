@@ -1,6 +1,6 @@
 `show.http` method exposes a JQuery like HTTP client ([`$.ajax({...})`](http://api.jquery.com/jquery.ajax/)).
 
-The following parameters are supported:
+The following parameters are supported as options:
 
 * `url`
 * `data`
@@ -10,7 +10,10 @@ The following parameters are supported:
 * `password`
 * `processData`
 
-It supports an additional parameter `processRequestData` allowing to control the automatic conversion of sent data payloads based on `Content-type` HTTP header.
+The following additional parameters are supported
+
+* `processRequestData` allowing to control the automatic conversion of sent data payloads based on `Content-type` HTTP header.
+
 
 ## The method response
 
@@ -33,9 +36,9 @@ The promise implements the following methods
 
 * `then(data, textStatus, response)` has the same signature as the `done` method.
 
-# Examples
+## Examples
 
-## Groovy example
+### Groovy example
 
 ```Groovy
 def options = [
@@ -54,3 +57,7 @@ show.http(options).then { data, textStatus, response ->
   return data
 }
 ```
+
+# Signing requests
+
+The `show.http`method allows to make `https` SSL requests (eventually signed using either `jks`, `keycert` or `pkcs12` signing methods)
