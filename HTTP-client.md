@@ -78,6 +78,32 @@ show.http(options).then( function(data, textStatus, response) {
 }
 ```
 
+### HTTP POST method with `XML` payload (Python)
+
+```Python
+options = {
+  'url': 'http://localhost:8080/test',
+  'type': 'POST',
+  'headers':{
+    'Content-type':'application/xml',
+    'Accept':'application/xml'
+   },
+   'data':{
+     'name':'Damien',
+     'age':8
+   }
+}
+
+def done(data, status, response):
+    print data.getElementsByTagName("name")
+    server.stop()
+
+def fail(response, status, error):
+    error.printStackTrace()
+
+show.http(options).done(done).fail(fail)
+```
+
 # Signing requests
 
 The `show.http`method allows to make `https` SSL requests (eventually signed using either `jks`, `keycert` or `pkcs12` signing methods)
