@@ -96,7 +96,6 @@ options = {
 
 def done(data, status, response):
     print data.getElementsByTagName("name")
-    server.stop()
 
 def fail(response, status, error):
     error.printStackTrace()
@@ -126,17 +125,32 @@ show.http([
 
 ## SSL connection on a untrusted HTTPS Server
 
-If the HTTPS server is untrusted, by default connections will not be initialised for security reasons. In order to force the connection, use the `rejectUnauthorized` option.
+If the HTTPS server is untrusted, by default connections will be rejected for security reasons. In order to force the connection, use the `rejectUnauthorized` option.
 
 ### Javascript example
 
 ```Javascript
 show.http({
-	url: 'https://localhost:8443/test',
+	url: 'https://my-untrusted-server:443',
 	ssl: {
 		rejectUnauthorized:false
 	}
 }).then( function(data, textStatus, response) {
-  return data.name + " " + data.age
+  return data
 }
+```
+
+## SSL connection on an HTTPS Server with a provided CA certificate
+
+```Python
+```Python
+options = {
+  url: 'https://my-untrusted-server:443',
+	ssl: {
+		ca:'ca/ca.crt'
+	}
+}
+
+def done(data, status, response):
+    print data
 ```
