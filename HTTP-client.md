@@ -65,7 +65,7 @@ var options = {
   url: 'http://localhost:8080/test',
   type: 'POST',
   headers:{
-    'Content-type':"application/json
+    'Content-type':'application/json'
   },
   data:{
     name:'Damien',
