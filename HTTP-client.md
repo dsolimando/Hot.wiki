@@ -107,3 +107,19 @@ show.http(options).done(done).fail(fail)
 # Signing requests
 
 The `show.http`method allows to make `https` SSL requests (eventually signed using either `jks`, `keycert` or `pkcs12` signing methods)
+
+The `ssl` option key will be used in order to configure the secure layer. If requests must be signed, required certificates must be accessible inside the project (in the `/show` folder)
+
+## SSL connection on a secure HTTPS Server
+
+In order to connect to a secured HTTP server (a server whose certificates have been signed by a certified CA), just use `https` as protocol in the `url` option in place of `http` 
+
+### Groovy Example
+
+```Groovy
+show.http([
+  url: 'https://www.google.com'
+]).done { data, textStatus, response ->
+  data
+}
+```
