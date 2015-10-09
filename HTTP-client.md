@@ -103,17 +103,17 @@ def fail(response, status, error):
 show.http(options).done(done).fail(fail)
 ```
 
-# Signing requests
+# Secure requests
 
 The `show.http`method allows to make `https` SSL requests (eventually signed using either `jks`, `keycert` or `pkcs12` signing methods)
 
 The `ssl` option key will be used in order to configure the secure layer. If requests must be signed, required certificates must be accessible inside the project (in the `/show` folder)
 
-## SSL connection on a trusted HTTPS Server
+### SSL connection on a trusted HTTPS Server
 
 In order to connect to a trusted HTTP server (a server whose certificates have been signed by a trusted CA), just use `https` as protocol in the `url` option in place of `http` 
 
-### Groovy Example
+#### Groovy Example
 
 ```Groovy
 show.http([
@@ -123,11 +123,11 @@ show.http([
 }
 ```
 
-## SSL connection on a untrusted HTTPS Server
+### SSL connection on a untrusted HTTPS Server
 
 If the HTTPS server is untrusted, by default connections will be rejected for security reasons. In order to force the connection, use the `rejectUnauthorized` option.
 
-### Javascript example
+#### Javascript example
 
 ```Javascript
 show.http({
@@ -140,9 +140,10 @@ show.http({
 }
 ```
 
-## SSL connection on an HTTPS Server with a provided CA certificate
+### SSL connection on an HTTPS Server with a provided CA certificate
 
-```Python
+In custom PKI infrastructures scenarios where server certificates has been signed by a custom CA, you can use the ssl `ca` option to specify the CA certificate used to sign the HTTPS server certificate. 
+
 ```Python
 options = {
   url: 'https://my-untrusted-server:443',
