@@ -36,9 +36,9 @@ The promise implements the following methods
 
 * `then(data, textStatus, response)` has the same signature as the `done` method.
 
-## Groovy Examples
+## Examples
 
-### HTTP POST method with `form-urlencoded` payload
+#### HTTP POST method with `form-urlencoded` payload (Groovy)
 
 ```Groovy
 def options = [
@@ -54,26 +54,26 @@ def options = [
 ]
 
 show.http(options).then { data, textStatus, response ->
-  return data
+  data
 }
 ```
 
-### HTTP POST method with `JSON` payload
+### HTTP POST method with `JSON` payload (Javascript)
 
-```Groovy
-def options = [
+```Javascript
+var options = {
   url: 'http://localhost:8080/test',
   type: 'POST',
-  headers:[
+  headers:{
     'Content-type':"application/json
-  ],
-  data:[
+  },
+  data:{
     name:'Damien',
     age:8
-  ]
-]
+  }
+}
 
-show.http(options).then { data, textStatus, response ->
+show.http(options).then( function(data, textStatus, response) {
   return data.name + " " + data.age
 }
 ```
