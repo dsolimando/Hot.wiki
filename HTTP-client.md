@@ -110,9 +110,9 @@ The `show.http`method allows to make `https` SSL requests (eventually signed usi
 
 The `ssl` option key will be used in order to configure the secure layer. If requests must be signed, required certificates must be accessible inside the project (in the `/show` folder)
 
-## SSL connection on a secure HTTPS Server
+## SSL connection on a trusted HTTPS Server
 
-In order to connect to a secured HTTP server (a server whose certificates have been signed by a certified CA), just use `https` as protocol in the `url` option in place of `http` 
+In order to connect to a trusted HTTP server (a server whose certificates have been signed by a trusted CA), just use `https` as protocol in the `url` option in place of `http` 
 
 ### Groovy Example
 
@@ -121,5 +121,22 @@ show.http([
   url: 'https://www.google.com'
 ]).done { data, textStatus, response ->
   data
+}
+```
+
+## SSL connection on a untrusted HTTPS Server
+
+If the HTTPS server is untrusted, by default connections will not be initialised for security reasons. In order to force the connection, use the `rejectUnauthorized` option.
+
+### Javascript example
+
+```Javascript
+show.http({
+	url: 'https://localhost:8443/test',
+	ssl: {
+		rejectUnauthorized:false
+	}
+}).then( function(data, textStatus, response) {
+  return data.name + " " + data.age
 }
 ```
