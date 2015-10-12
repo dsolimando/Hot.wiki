@@ -155,3 +155,20 @@ options = {
 def done(data, status, response):
     print data
 ```
+
+## Signing the client requests
+
+Some HTTP connections requires client signed requests. The three main certificate technologies are supported:
+
+* JKS
+* keycert
+* pkcs12
+
+### JKS
+
+[JKS](https://en.wikipedia.org/wiki/Keystore) (Java keystore) is the JVM built-in infrastructure to manage certificates. It's a key store containing all JVM certificates.
+
+You can sign HTTPS requests with a certificate stored in a JKS with the following options:
+* `jks` the location of the keystore file in the project (relative to the `/show` directory)
+* `jksPassword` the password of the keystore
+* `jksCertificatePassword` the certificate password
