@@ -172,3 +172,23 @@ You can sign HTTPS requests with keys/certificates stored in a JKS with the foll
 * `jks` the location of the keystore file in the project (relative to the `/show` directory)
 * `jksPassword` the password of the keystore
 * `jksCertificatePassword` the certificate password (optional, use `jksPassword` if empty)
+
+#### Javascript Example
+
+```Javascript
+show.http({
+	url: 'https://my-untrusted-server:443',
+	ssl: {
+		ca:'ca/ca.crt',
+		jks:"ca/client.jks",
+		jksPassword:"clientclient",
+		jksCertificatePassword:"client"
+	}
+}).then( function(data, textStatus, response) {
+  return data
+}
+```
+
+### Keycert
+
+You can sign your requests with a pair of private/public key files (`.key` and `.crt` files).
