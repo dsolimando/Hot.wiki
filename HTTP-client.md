@@ -170,5 +170,5 @@ Some HTTP connections requires client signed requests. The three main certificat
 
 You can sign HTTPS requests with keys/certificates stored in a JKS with the following options:
 * `jks` the location of the keystore file in the project (relative to the `/show` directory)
-* `jksPassword` the password of the keystore (optional)
-* `jksCertificatePassword` the certificate password (optional)
+* `jksPassword` the password of the keystore
+* `jksCertificatePassword` the certificate password (optional, use `jksPassword` if empty)
