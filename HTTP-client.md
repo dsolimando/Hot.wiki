@@ -166,9 +166,9 @@ Some HTTP connections requires client signed requests. The three main certificat
 
 ### JKS
 
-[JKS](https://en.wikipedia.org/wiki/Keystore) (Java keystore) is the JVM built-in infrastructure to manage certificates. It's a key store containing all JVM certificates.
+[JKS](https://en.wikipedia.org/wiki/Keystore) (Java keystore) is the JVM built-in infrastructure to manage certificates. It's a store containing certificates and private/public keys.
 
-You can sign HTTPS requests with a certificate stored in a JKS with the following options:
+You can sign HTTPS requests with keys/certificates stored in a JKS with the following options:
 * `jks` the location of the keystore file in the project (relative to the `/show` directory)
-* `jksPassword` the password of the keystore
-* `jksCertificatePassword` the certificate password
+* `jksPassword` the password of the keystore (optional)
+* `jksCertificatePassword` the certificate password (optional)
