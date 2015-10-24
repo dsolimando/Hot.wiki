@@ -192,3 +192,6 @@ show.http({
 ### Keycert
 
 You can sign your requests with a pair of private/public key files (`.key` and `.crt` files).
+
+#### Groovy Example
+
