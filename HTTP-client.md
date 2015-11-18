@@ -158,11 +158,7 @@ def done(data, status, response):
 
 ## Signing the client requests
 
-Some HTTP connections require that clients sign their requests. Hot supports the three main certificate technologies:
-
-* JKS
-* keycert
-* PKCS12
+In some scenarios clients are required to sign their requests. Hot supports the JKS, PKCS12 and key/cert certificate file formats.
 
 ### JKS
 
