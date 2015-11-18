@@ -162,7 +162,7 @@ Some HTTP connections require that clients sign their requests. Hot supports the
 
 * JKS
 * keycert
-* pkcs12
+* PKCS12
 
 ### JKS
 
