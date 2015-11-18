@@ -186,7 +186,7 @@ show.http({
 	}
 }).then( function(data, textStatus, response) {
   return data
-}
+})
 ```
 
 ### Keycert
@@ -195,3 +195,34 @@ You can sign your requests with a pair of private/public key files (`.key` and `
 
 #### Groovy Example
 
+```Groovy
+show.http([
+	url: 'https://my-untrusted-server:443',
+	ssl: [
+		ca:'ca/ca.crt',
+		key:"ca/client.key",
+		cert:"ca/client.crt",
+		passphrase:"client"
+	]
+]).then { data, textStatus, response ->
+   data
+}
+```
+
+### PKCS12
+
+Finally you can sign your requests with keys/certificates stored in the [PKCS12](https://en.wikipedia.org/wiki/PKCS_12) file format.
+
+### JS example
+```Javascript
+show.http({
+	url: 'https://my-untrusted-server:443',
+	ssl: {
+		ca:'ca/ca.crt',
+		p12:"ca/client.p12",
+		passphrase:"client"
+	}
+}).then( function(data, textStatus, response) {
+  return data
+})
+```
