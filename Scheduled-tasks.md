@@ -37,13 +37,13 @@ The `show.setInterval(..)` method will continue calling the function until `show
 
 The ID value returned by `setInterval()` is used as the parameter for the `clearInterval()` method
 
-## JS example
+### JS example
 
 ```Javascript
 show.setInterval(function(){ hprint("Hello"); }, 3000);
 ```
 
-## Groovy example
+### Groovy example
 
 ```groovy
 def id = show.setInterval({
