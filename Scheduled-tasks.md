@@ -29,7 +29,7 @@ show.setTimeout( {
 
 This code will make an HTTP request 5 seconds after the `setTimeout` method has been called but the delayed task will be canceled one second after the method call.
 
-## repeated tasks
+## Repeated tasks
 
 In order to call a function or evaluates an expression at specified intervals, you can call the `show.setInterval(..)` method. It takes two arguments: a function to execute and the intervals (in milliseconds) on how often to execute the code.
 
