@@ -36,3 +36,23 @@ In order to call a function or evaluates an expression at specified intervals, y
 The `show.setInterval(..)` method will continue calling the function until `show.clearInterval()` is called.
 
 The ID value returned by `setInterval()` is used as the parameter for the `clearInterval()` method
+
+## JS example
+
+```Javascript
+show.setInterval(function(){ hprint("Hello"); }, 3000);
+```
+
+## Groovy example
+
+```groovy
+def id = show.setInterval({
+   show.http [url:'http://example.com']
+},1000)
+
+show.setTimeout ({
+   show.clearTimeout(id)
+},10000)
+```
+
+This code will launch a task that makes HTTP requests every second during 10 seconds.
