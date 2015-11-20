@@ -1,4 +1,4 @@
-A show is the Hot **package of code**. Each show is **single threaded** meaning code inside cannot be blocking. Show code is packaged as a script file with one of the following extensions:
+A show is the Hot **package of code**. Each show is **single threaded** meaning code inside cannot be blocking. See show has a server version of a browser tab in the javascript world. Show code is packaged as a script file with one of the following extensions:
 * `.show.groovy` show written in groovy
 * `.show.js` show written in javascript
 * `.show.py` show written in python 
