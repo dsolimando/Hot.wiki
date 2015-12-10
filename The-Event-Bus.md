@@ -26,7 +26,7 @@ That method takes a two parameters
 ```Groovy 
 show.on('item-created', { message ->
    // Do something with the message
-}
+})
 ```
 
 The callback receives the message sent on the bus as only parameter. It must be a serialisable type. Primitive types, String and Maps/Dictionary/Objects are supported.
@@ -49,7 +49,7 @@ If different shows need to communicate with each others, juste use the `show.eve
 ```Groovy 
 show.eventbus.on('item-created', { message ->
    // Do something with the message
-}
+})
 ```
 
 #### Javascript Example
