@@ -35,6 +35,7 @@ The callback receives the message sent on the bus as only parameter. It must be 
 
 In order to publish a message on the show event bus, use the `show.publish(myEvent, message)` method.
 
+#### Javascript Example
 ```Javascript
 show.publish('item-created', item)
 ```
@@ -50,6 +51,8 @@ show.eventbus.on('item-created', { message ->
    // Do something with the message
 }
 ```
+
+#### Javascript Example
 
 ```Javascript
 show.eventbus.publish('item-created', item)
