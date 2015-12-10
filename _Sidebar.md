@@ -9,7 +9,7 @@
         * [Retrieving data](https://github.com/dsolimando/Hot/wiki/Retrieving-data-with-find%28%29)
 * [Making HTTP requests](https://github.com/dsolimando/Hot/wiki/HTTP-client)
 * [Hot Promises](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot)
-* [Event Bus] (https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
+* [The Event Bus] (https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
 * [Blocking code](https://github.com/dsolimando/Hot/wiki/Blocking-code)
 * [Scheduled tasks](https://github.com/dsolimando/Hot/wiki/Scheduled-tasks)
 * [JEE Application servers support](https://github.com/dsolimando/Hot/wiki/Application-servers-support)
