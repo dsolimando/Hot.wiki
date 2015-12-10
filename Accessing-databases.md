@@ -24,6 +24,16 @@ $ hot <dbtype> -n <db_identifier>
 
 where `dbtype` is one of the above RDBM's and `db_identifier` is a unique key that identify the datasource in your project
 
+## Removing datasources of a project
+
+In order to remove a datasource of your project use the `hot`command line tool
+
+```bash
+$ hot rmdb -n <db_identifier> 
+```
+
+where `db_identifier` is the unique key that identify the datasource in your project
+
 ### Mysql
 
 CLI usage:
