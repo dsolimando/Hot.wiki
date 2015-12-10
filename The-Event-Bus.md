@@ -1,6 +1,6 @@
 The event bus allows different parts of your application to communicate with each other irrespective of what language they are written in, and whether they’re in the same show, or in a different show.
 
-The event bus forms a distributed publish/subscribe messaging system.
+The event bus forms a publish/subscribe messaging system.
 
 The event bus API is very simple. It basically involves registering handlers, unregistering handlers and sending and publishing messages.
 
