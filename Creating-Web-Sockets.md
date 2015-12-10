@@ -8,7 +8,7 @@ websocket.addHandler([path:"/chatroom"]).connect { connection ->
 }
 ```
 
-The `addHandler([path1,path2,...,pathN])` take a collection of paths clients will be able to connect to.
+The `addHandler(optionsMap)` take an options object. The only option actually supported is the URL path of the WebSocket 
 
 The `connect(callback)` method take a callback function as only parameter. That callback receives a `connection` object.
 
