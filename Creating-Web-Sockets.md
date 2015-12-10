@@ -16,7 +16,7 @@ The `connection` object allows the binding of callbacks for various events like 
 
 ## React to incoming data
 
-The `data` method of the `connection` object allow to bind a callback to incoming data events.
+The `data()` method of the `connection` object allow to bind a callback to incoming data events.
 
 ### Example in Javascript
 
