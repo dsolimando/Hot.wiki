@@ -1,0 +1,37 @@
+The event bus allows different parts of your application to communicate with each other irrespective of what language they are written in, and whether they’re in the same show, or in a different show.
+
+The event bus forms a distributed publish/subscribe messaging system.
+
+The event bus API is very simple. It basically involves registering handlers, unregistering handlers and sending and publishing messages.
+
+## Behind the scene
+
+The Hot event bus implementation use the reactor pattern and leverage the ultra-performant [LMAX Disruptor RingBuffer](https://github.com/LMAX-Exchange/disruptor)
+
+## Intrashow communication
+
+Different parts of a show can communicate with each other through an internal event bus. Each message sent to that bus will be a received only by subscribers registered in that show.
+
+### Message subscription
+
+In order to register a subscriber to the show's event bus, just use the `show.on(eventName, callback)` method.
+
+That method takes a two parameters
+
+* `eventName`: a string representing the event on which the subscriber will react.
+* `callback`: a function callback that will be called each time 'eventName' is sent to the bus.
+
+#### Groovy Example
+
+```Groovy 
+
+show.on('item-created', { message ->
+   // Do something with the message
+}
+```
+
+The callback receives the message sent on the bus as only parameter. It must be a serialisable type. Primitive types, String and Maps/Dictionary/Objects are supported.
+
+## Intershow communication
+
+If different shows need to communicate with each others, juste use the `show.eventBus` the same way you did in intrashow communication scenarios.
