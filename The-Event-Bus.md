@@ -41,7 +41,7 @@ show.publish('item-created', item)
 
 ## Intershow communication
 
-If different shows need to communicate with each others, juste use the `show.eventbus` the same way you did in intrashow communication scenarios.
+If different shows need to communicate with each others, juste use the `show.eventbus` object the same way you did in intrashow communication scenarios.
 
 #### Groovy Example
 
