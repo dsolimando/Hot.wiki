@@ -187,7 +187,7 @@ will add a datasource named `m1` targeting a `localhost` mongodb server. The dat
 
 ## Removing datasources of a project
 
-In order to remove a datasource of your project use the `hot`command line tool
+In order to remove a datasource of your project, use the following command
 
 ```bash
 $ hot rmdb -n <db_identifier> 
