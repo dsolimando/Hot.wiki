@@ -40,6 +40,16 @@ In order to publish a message on the show event bus, use the `show.publish(myEve
 show.publish('item-created', item)
 ```
 
+### Un-registering Handlers
+
+To unregister a handler, simply call the `show.off(eventName)`.
+
+#### Python example
+
+```Python
+show.off('item-created')
+```
+
 ## Intershow communication
 
 If different shows need to communicate with each others, juste use the `show.eventbus` object the same way you did in intrashow communication scenarios.
