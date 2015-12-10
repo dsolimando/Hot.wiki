@@ -12,5 +12,5 @@
 * [The Event Bus] (https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
 * [Blocking code](https://github.com/dsolimando/Hot/wiki/Blocking-code)
 * [Scheduled tasks](https://github.com/dsolimando/Hot/wiki/Scheduled-tasks)
-* [Web Sockets support](https://github.com/dsolimando/Hot/wiki/Creating-Web-Sockets)
+* [WebSockets support](https://github.com/dsolimando/Hot/wiki/Creating-Web-Sockets)
 * [JEE Application servers support](https://github.com/dsolimando/Hot/wiki/Application-servers-support)
