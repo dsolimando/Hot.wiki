@@ -1,4 +1,4 @@
-The Hot framework make database access easy. Each show exposes a `show.db` object if a database is defined in the project. 
+The Hot framework makes database access easy. Each show exposes a `show.db` object if a database is defined in the project. 
 
 Accessing multiple databases in the same project is supported. If multiple databases are defined, a `show.db` map is provided in each show, each map entry targeting a previously defined database.
 
