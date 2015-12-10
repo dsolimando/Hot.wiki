@@ -54,7 +54,7 @@ show.off('item-created')
 
 If different shows need to communicate with each others, juste use the `show.eventbus` object the same way you did in intrashow communication scenarios.
 
-#### Groovy Example
+#### Registration in Groovy
 
 ```Groovy 
 show.eventbus.on('item-created', { message ->
@@ -62,8 +62,13 @@ show.eventbus.on('item-created', { message ->
 })
 ```
 
-#### Javascript Example
+#### Publishing in Javascript
 
 ```Javascript
 show.eventbus.publish('item-created', item)
+```
+
+#### Un-Subscribing in Python
+```Python
+show.eventbus.off('item-created')
 ```
