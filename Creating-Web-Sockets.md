@@ -23,5 +23,31 @@ The `data` method of the `connection` object allow to bind a callback to incomin
 ```javascript
 connection.data ( function (data) {
     // Do something with incoming data
-}	
+})
+```
+
+## Writing to the socket
+
+In order to write to the Web Socket, just use the `connection.write(data)` method.
+
+### Example in Groovy
+
+```groovy
+connection.data { data ->
+    connection.write data
+}
+```
+
+This code implements an echo WebSocket returning the message sent by the client
+
+## Closing The connection
+
+The `connection` object allows to react to a closed socket event with the `close` method 
+
+### Example in python
+
+```python
+def close():
+   # Do something when Web Socket is closed by the client
+   pass
 ```
