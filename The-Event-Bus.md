@@ -24,7 +24,6 @@ That method takes a two parameters
 #### Groovy Example
 
 ```Groovy 
-
 show.on('item-created', { message ->
    // Do something with the message
 }
@@ -32,6 +31,26 @@ show.on('item-created', { message ->
 
 The callback receives the message sent on the bus as only parameter. It must be a serialisable type. Primitive types, String and Maps/Dictionary/Objects are supported.
 
+### Message publishing
+
+In order to publish a message on the show event bus, use the `show.publish(myEvent, message)` method.
+
+```Javascript
+show.publish('item-created', item)
+```
+
 ## Intershow communication
 
-If different shows need to communicate with each others, juste use the `show.eventBus` the same way you did in intrashow communication scenarios.
+If different shows need to communicate with each others, juste use the `show.eventbus` the same way you did in intrashow communication scenarios.
+
+#### Groovy Example
+
+```Groovy 
+show.eventbus.on('item-created', { message ->
+   // Do something with the message
+}
+```
+
+```Javascript
+show.eventbus.publish('item-created', item)
+```
