@@ -10,7 +10,7 @@ websocket.addHandler([path:"/chatroom"]).connect { connection ->
 
 The `addHandler([path1,path2,...,pathN])` take a collection of paths clients will be able to connect to.
 
-The `connect(callback)` method take a callback function as only parameter. That callback receives a `connection` object as only parameter.
+The `connect(callback)` method take a callback function as only parameter. That callback receives a `connection` object.
 
 The `connection` object allows the binding of callbacks for various events like data reception, connection close,...
 
