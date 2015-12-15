@@ -4,17 +4,57 @@ Hot allows you to add authentication and authorisations based on multiple backen
 
 * Database
 * LDAP
-* Facebook
-* Google 
-* Twitter
+* OAuth (Twitter)
+* OAuth (Facebook, Google)
 
 The nice think is that you secure your app the same way independently of the underlying login backend. 
 
 ## Adding security to your project
 
-In order to secure your app, use the `hot` CLI the following way
+In order to secure your app, simply use the `hot` CLI the following way
 
 ### Database backend
 ```bash
-hot 
+> hot auth-db -n <datasource_name> [-u <username>] [-p <password>] [-roles <coma seperated list of roles>]
+```
+
+```
+-n,--name <arg>       Name of the datasource
+-p,--password <arg>   Default password (associated to username) to insert
+                       in the DB (optional)
+-roles <arg>          List of roles associatted to username (optional)
+-u,--username <arg>   Default username to insert in the DB (optional)
+```
+
+The datasource must have been previously defined in your project. You can optionally create a default user via the `username`, `password` and `roles` parameters.
+
+The following tables must be created before adding the authentication backend.
+
+#### H2 Schema
+```SQL
+CREATE TABLE users(
+	username varchar_ignorecase(50) NOT NULL PRIMARY KEY,
+	password varchar_ignorecase(50) NOT NULL,
+	enabled boolean not null);
+
+CREATE TABLE authorities (
+	username varchar_ignorecase(50) NOT NULL,
+	authority varchar_ignorecase(50) NOT NULL,
+	CONSTRAINT fk_authorities_users foreign key(username) references users(username));
+	CREATE UNIQUE INDEX ix_auth_username on authorities (username,authority);
+```
+
+#### Mysql Schema
+```SQL
+CREATE TABLE IF NOT EXISTS users(
+	username varchar(50) NOT NULL PRIMARY KEY,
+	password varchar(50) NOT NULL,
+	enabled boolean not null) engine = InnoDb;
+
+CREATE TABLE IF NOT EXISTS authorities (
+	username varchar(50) NOT NULL,
+	authority varchar(50) NOT NULL,
+	foreign key (username) references users(username)) engine = InnoDb;
+	
+CREATE UNIQUE INDEX ix_auth_username on authorities (username,authority);
 ```
