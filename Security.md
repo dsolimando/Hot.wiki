@@ -14,6 +14,13 @@ The nice think is that you secure your app the same way independently of the und
 In order to secure your app, simply use the `hot` CLI the following way
 
 ### Database backend
+
+The Database backend use a set of tables previously created in one of the datasources defined in your project.
+
+User informations (username, password, roles, ...) are stored in these tables.
+
+The following command will be used to add the DB based security layer to your app:
+
 ```bash
 $> hot auth-db -n <datasource_name> [-u <username>] [-p <password>] [-roles <coma seperated list of roles>]
 ```
@@ -73,3 +80,6 @@ create table authorities (
     constraint fk_authorities_users foreign key(username) references users(username)
 );
 ```
+
+### LDAP backend
+
