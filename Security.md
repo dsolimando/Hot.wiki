@@ -92,15 +92,15 @@ $> hot auth-ldap -url <ldap url> [-gsb <group-search-base> -gsf <group-search-fi
 
 -gsb,--group-search-base <arg>     search base for group searches
                                     (optional)
- -gsf,--group-search-filter <arg>   the LDAP filter to search for groups
+-gsf,--group-search-filter <arg>   the LDAP filter to search for groups
                                     (optional)
- -udp,--user-dn-patterns <arg>      the LDAP patterns for finding the
+-udp,--user-dn-patterns <arg>      the LDAP patterns for finding the
                                     usernames (optional)
- -url <arg>                         ldap url in the form of
+-url <arg>                         ldap url in the form of
                                     'ldap://example.com:389/dc=example,dc=
                                     com'
- -usb,--user-search-base <arg>      search base for user searches
+-usb,--user-search-base <arg>      search base for user searches
                                     (optional)
- -usf,--user-search-filter <arg>    the LDAP filter used to search for
+-usf,--user-search-filter <arg>    the LDAP filter used to search for
                                     users (optional)
 ```
