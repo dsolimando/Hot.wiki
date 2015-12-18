@@ -66,7 +66,7 @@ CREATE TABLE IF NOT EXISTS authorities (
 CREATE UNIQUE INDEX ix_auth_username on authorities (username,authority);
 ```
 
-### Oracle Schema
+#### Oracle Schema
 ```SQL
 create table users(
     username varchar2(50) not null primary key,
@@ -82,4 +82,8 @@ create table authorities (
 ```
 
 ### LDAP backend
+
+Le LDAP backend use a LDAP server to handle authentication and autorisations.
+
+The following command will be used to add the LDAP based security layer to your app:
 
