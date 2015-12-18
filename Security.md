@@ -88,5 +88,5 @@ Le LDAP backend use a LDAP server to handle authentication and autorisations.
 The following command will be used to add the LDAP based security layer to your app:
 
 ```bash
-hot auth-ldap -url <ldap url> [<gsb> <gsf> | <udp> | <usb> <usf>]
+hot auth-ldap -url <ldap url> [-gsb <group-search-base> -gsf <group-search-filter> | -udp <user-dn-patterns> | -usb <user-search-base> -usf <user-search-filter>]
 ```
