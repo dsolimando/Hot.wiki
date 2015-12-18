@@ -59,7 +59,7 @@ CREATE TABLE IF NOT EXISTS authorities (
 CREATE UNIQUE INDEX ix_auth_username on authorities (username,authority);
 ```
 
-### oracle Schema
+### Oracle Schema
 ```SQL
 create table users(
     username varchar2(50) not null primary key,
