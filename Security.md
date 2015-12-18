@@ -35,7 +35,7 @@ $> hot auth-db -n <datasource_name> [-u <username>] [-p <password>] [-roles <com
 
 The datasource must be previously defined in your project. You can optionally create a default user via the `username`, `password` and `roles` parameters.
 
-The following tables must be created before adding the authentication backend.
+The `users` and `authorities` tables must be created before adding the authentication backend. They will contain users infos and associated roles.
 
 #### H2 Schema
 ```SQL
@@ -105,3 +105,4 @@ $> hot auth-ldap -url <ldap url> [-gsb <group-search-base> -gsf <group-search-fi
 -usf,--user-search-filter <arg>    the LDAP filter used to search for
                                     users (optional)
 ```
+
