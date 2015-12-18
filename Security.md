@@ -89,7 +89,8 @@ The following command will be used to add the LDAP based security layer to your 
 
 ```
 $> hot auth-ldap -url <ldap url> [-gsb <group-search-base> -gsf <group-search-filter> | -udp <user-dn-patterns> | -usb <user-search-base> -usf <user-search-filter>]
-
+```
+```
 -gsb,--group-search-base <arg>     search base for group searches
                                     (optional)
 -gsf,--group-search-filter <arg>   the LDAP filter to search for groups
