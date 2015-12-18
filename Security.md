@@ -15,7 +15,7 @@ In order to secure your app, simply use the `hot` CLI the following way
 
 ### Database backend
 ```bash
-> hot auth-db -n <datasource_name> [-u <username>] [-p <password>] [-roles <coma seperated list of roles>]
+$> hot auth-db -n <datasource_name> [-u <username>] [-p <password>] [-roles <coma seperated list of roles>]
 ```
 
 ```
@@ -26,7 +26,7 @@ In order to secure your app, simply use the `hot` CLI the following way
 -u,--username <arg>   Default username to insert in the DB (optional)
 ```
 
-The datasource must have been previously defined in your project. You can optionally create a default user via the `username`, `password` and `roles` parameters.
+The datasource must be previously defined in your project. You can optionally create a default user via the `username`, `password` and `roles` parameters.
 
 The following tables must be created before adding the authentication backend.
 
@@ -57,4 +57,19 @@ CREATE TABLE IF NOT EXISTS authorities (
 	foreign key (username) references users(username)) engine = InnoDb;
 	
 CREATE UNIQUE INDEX ix_auth_username on authorities (username,authority);
+```
+
+### oracle Schema
+```SQL
+create table users(
+    username varchar2(50) not null primary key,
+    password varchar2(50) not null,
+    enabled number(1) not null
+);
+
+create table authorities (
+    username varchar2(50) not null,
+    authority varchar2(50) not null,
+    constraint fk_authorities_users foreign key(username) references users(username)
+);
 ```
