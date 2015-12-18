@@ -11,7 +11,7 @@ The nice think is that you secure your app the same way independently of the und
 
 ## Adding security to your project
 
-In order to secure your app, simply use the `hot` CLI the following way
+In order to secure your app, simply use the `hot` CLI.
 
 ### Database backend
 
