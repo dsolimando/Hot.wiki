@@ -188,6 +188,7 @@ In order to secure your REST endpoints, simply call the `auth()` method from the
 You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured backend. In OAuth scenario, no role are associated to the user.
 
 ### Groovy example
+```Groovy
 rest.post("/rem/modifications").auth('EDITOR', 'PLANNER', 'SYSTEM').then { req ->
   ...
 }
