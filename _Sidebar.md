@@ -8,7 +8,7 @@
     * [Querying the database](https://github.com/dsolimando/Hot/wiki/Querying-the-database)
         * [Retrieving data](https://github.com/dsolimando/Hot/wiki/Retrieving-data-with-find%28%29)
 * [Securing your app](https://github.com/dsolimando/Hot/wiki/Security)
-   *[Form based authentication](https://github.com/dsolimando/Hot/wiki/Form-based-Login)
+   * [Form based authentication](https://github.com/dsolimando/Hot/wiki/Form-based-Login)
 * [Making HTTP requests](https://github.com/dsolimando/Hot/wiki/HTTP-client)
 * [Hot Promises](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot)
 * [The Event Bus] (https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
