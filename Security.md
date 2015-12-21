@@ -147,3 +147,31 @@ hot auth-google -id <client ID> -sec <client secret>
 -sec,--client-secret <arg>   The client secret you obtained from the
                              Developers Console
 ```
+
+## Removing security of your project
+
+### Database backend
+```
+hot auth-db -r
+```
+
+### LDAP backend
+```
+hot auth-ldap -r
+```
+
+### Facebook Login backend
+```
+hot auth-facebook -r
+```
+
+### Twitter authentication backend
+```
+hot auth-twitter -r
+```
+
+### Google authentication backend
+```
+hot auth-google -r
+```
+
