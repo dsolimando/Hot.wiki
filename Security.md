@@ -119,3 +119,17 @@ hot auth-facebook -id <App id> -sec <App secret>
 -id,--app-id <arg>        Facebook provided application id
 -sec,--app-secret <arg>   Facebook provided application secret
 ```
+
+### Twitter authentication backend
+
+You can add a OAuth based Twitter authentication backend. Your app must be registered on Twitter and you must have received a consumer key/password pair.
+
+The following command will be used to add the Twitter login based security layer to your app:
+
+```
+hot auth-twitter -ck <consumer key> -cp <consumer password>
+```
+```
+-ck,--consumer-key <arg>        Twitter provided OAuth consumer key
+-cp,--consumer-password <arg>   Twitter provided OAuth consumer password
+```
