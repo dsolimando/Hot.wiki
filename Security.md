@@ -204,9 +204,22 @@ Available informations depends of the authentication backend. Database based aut
 OAuth/OAuth2 auth backend provides a bit more informations. The following attributes are provided:
 
 * `name`          - The name of the user.
-* `access token`  - The OAuth access token allowing various social API calls.
+* `accessToken`  - The OAuth access token allowing various social API calls.
 * `picture`       - A link to the user profile picture
 * `link`          - Link to the user profile on the OAuth platform (Facebook profile, Twitter profile,...)
 * `id`            - ID of the user on the OAUth platform.
 * `provider`      - OAuth provider (Facebook, Twitter or Google)
 * `expiresIn`     - Expiration timestamp for the access token.
+
+The following snippet expose a REST endpoint returning user informations.
+
+```javascript
+rest.post("/userInfos").auth().then(function(request){
+  return {
+     'name':request.user.name,
+     'picture':request.user.picture,
+     'link':request.user.link,
+     'id':request.user.id,
+     'provider':request.user.provider
+})
+```
