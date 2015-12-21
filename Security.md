@@ -221,5 +221,6 @@ rest.post("/userInfos").auth().then(function(request){
      'link':request.user.link,
      'id':request.user.id,
      'provider':request.user.provider
+   }
 })
 ```
