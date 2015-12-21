@@ -7,6 +7,7 @@
 * [Accessing databases](https://github.com/dsolimando/Hot/wiki/Accessing-databases)
     * [Querying the database](https://github.com/dsolimando/Hot/wiki/Querying-the-database)
         * [Retrieving data](https://github.com/dsolimando/Hot/wiki/Retrieving-data-with-find%28%29)
+* [Securing your app](https://github.com/dsolimando/Hot/wiki/Security)
 * [Making HTTP requests](https://github.com/dsolimando/Hot/wiki/HTTP-client)
 * [Hot Promises](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot)
 * [The Event Bus] (https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
