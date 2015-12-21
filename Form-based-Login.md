@@ -1,0 +1,1 @@
+Trying to access secured resources through a web browser will redirect to a 
