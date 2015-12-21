@@ -1,1 +1,1 @@
-Trying to access secured static resources like `html`pages, `JS` scripts, `css` files, images,... through a web browser will redirect the user to either a login.html page located in www if it exists or to a generated login form.
+Trying to access secured static resources like `html`pages, `JS` scripts, `css` files, images,... through a web browser will redirect the user to either a login.html page located in `www` if it exists or to a generated login form.
