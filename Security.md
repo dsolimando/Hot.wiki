@@ -90,18 +90,18 @@ $> hot auth-ldap -url <ldap url> [ -udp <user-dn-patterns> |  -usb <user-search-
 ```
 ```
 -gsb,--group-search-base <arg>     search base for group searches
-                                    (optional)
+                                   (optional)
 -gsf,--group-search-filter <arg>   the LDAP filter to search for groups
-                                    (optional)
+                                   (optional)
 -udp,--user-dn-patterns <arg>      the LDAP patterns for finding the
-                                    usernames (optional)
+                                   usernames (optional)
 -url <arg>                         ldap url in the form of
-                                    'ldap://example.com:389/dc=example,dc=
-                                    com'
+                                   'ldap://example.com:389/dc=example,dc=
+                                   com'
 -usb,--user-search-base <arg>      search base for user searches
-                                    (optional)
+                                   (optional)
 -usf,--user-search-filter <arg>    the LDAP filter used to search for
-                                    users (optional)
+                                   users (optional)
 ```
 
 ### Facebook Login backend
@@ -111,7 +111,7 @@ You can add a OAuth2 based Facebook login authentication backend. Your app must 
 The following command will be used to add the Facebook login based security layer to your app:
 
 ```
-hot auth-facebook -id <App id> -sec <App secret>
+$> hot auth-facebook -id <App id> -sec <App secret>
 ```
 ```
 -id,--app-id <arg>        Facebook provided application id
@@ -125,7 +125,7 @@ You can add a OAuth based Twitter authentication backend. Your app must be regis
 The following command will be used to add the Twitter login based security layer to your app:
 
 ```
-hot auth-twitter -ck <consumer key> -cp <consumer password>
+$> hot auth-twitter -ck <consumer key> -cp <consumer password>
 ```
 ```
 -ck,--consumer-key <arg>        Twitter provided OAuth consumer key
@@ -139,7 +139,7 @@ You can add a OAuth2 based Google authentication backend. Your app must be regis
 The following command will be used to add the Google login based security layer to your app:
 
 ```
-hot auth-google -id <client ID> -sec <client secret>
+$> hot auth-google -id <client ID> -sec <client secret>
 ```
 ```
 -id,--client-id <arg>        The client ID you obtained from the Google
@@ -152,26 +152,26 @@ hot auth-google -id <client ID> -sec <client secret>
 
 ### Database backend
 ```
-hot auth-db -r
+$> hot auth-db -r
 ```
 
 ### LDAP backend
 ```
-hot auth-ldap -r
+$> hot auth-ldap -r
 ```
 
 ### Facebook Login backend
 ```
-hot auth-facebook -r
+$> hot auth-facebook -r
 ```
 
 ### Twitter authentication backend
 ```
-hot auth-twitter -r
+$> hot auth-twitter -r
 ```
 
 ### Google authentication backend
 ```
-hot auth-google -r
+$> hot auth-google -r
 ```
 
