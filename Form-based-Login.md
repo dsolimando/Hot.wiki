@@ -25,4 +25,6 @@ If you wish to use your own login page, just create a `login.html` in the `www` 
 
 You will notice the `login` value for the `<form>` action attribute. 
 
-The `username` and `password` will be sent to the server in order to search a matching user. The password will be automatically encoded using the [BCrypt](https://en.wikipedia.org/wiki/Bcrypt) encoder. 
+The `username` and `password` will be sent to the server in order to search a matching user. The password will be automatically encoded using the [BCrypt](https://en.wikipedia.org/wiki/Bcrypt) encoder if a database backend is used. 
+
+Once a matching user is found, the user can access to all secured static resources and all protected REST endpoints.
