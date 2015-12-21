@@ -16,7 +16,7 @@ If you wish to use your own login page, just create a `login.html` in the `www` 
           <input type="password" name="password" id="password" value="" placeholder="Your password">
         </p>
         <p>
-          <button>Se connecter</button>
+          <button>Connect</button>
         </p>
 </form>
 ```
