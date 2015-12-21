@@ -5,7 +5,7 @@ Hot allows you to add authentication and authorisations based on multiple backen
 * Database
 * LDAP
 * OAuth (Twitter)
-* OAuth (Facebook, Google)
+* OAuth2 (Facebook, Google)
 
 The nice think is that you secure your app the same way independently of the underlying login backend. 
 
