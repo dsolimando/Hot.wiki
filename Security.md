@@ -17,8 +17,6 @@ In order to secure your app, simply use the `hot` CLI.
 
 The Database backend use a set of tables previously created in one of the datasources defined in your project.
 
-User informations (username, password, roles, ...) are stored in these tables.
-
 The following command will be used to add the DB based security layer to your app:
 
 ```bash
