@@ -187,11 +187,26 @@ In order to secure your REST endpoints, simply call the `auth()` method from the
 
 You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured backend. In OAuth scenario, no role are associated to the user.
 
-### Groovy example
+#### Groovy example
 ```Groovy
-rest.post("/article").auth('EDITOR', 'PLANNER', 'SYSTEM').then { req ->
+rest.post("/article").auth('EDITOR', 'PLANNER', 'SYSTEM').then { request ->
   ...
 }
 ```
 
 In this example, in order to access the `post("/article")` endpoint, the user must be authenticated and have the three mentioned roles.
+
+### Accessing user informations
+
+User informations are retrievable through the `user` attribute from the request object when authenticated users access REST endpoints.
+
+Available informations depends of the authentication backend. Database based authentication provides `name`, `password` and `roles` attributes. LDAP based backend provides the roles mentioned above plus the `dn` attribute.
+OAuth/OAuth2 auth backend provides a bit more informations. The following attributes are provided:
+
+* `name`          - The name of the user.
+* `access token`  - The OAuth access token allowing various social API calls.
+* `picture`       - A link to the user profile picture
+* `link`          - Link to the user profile on the OAuth platform (Facebook profile, Twitter profile,...)
+* `id`            - ID of the user on the OAUth platform.
+* `provider`      - OAuth provider (Facebook, Twitter or Google)
+* `expiresIn`     - Expiration timestamp for the access token.
