@@ -105,3 +105,17 @@ $> hot auth-ldap -url <ldap url> [ -udp <user-dn-patterns> |  -usb <user-search-
 -usf,--user-search-filter <arg>    the LDAP filter used to search for
                                     users (optional)
 ```
+
+### Facebook Login backend
+
+You can add a OAuth2 based Facebook login authentication backend. Your app must be registered on Facebook and you must have received a App Id/App Secret pair.
+
+The following command will be used to add the Facebook login based security layer to your app:
+
+```
+hot auth-facebook -id <App id> -sec <App secret>
+```
+```
+-id,--app-id <arg>        Facebook provided application id
+-sec,--app-secret <arg>   Facebook provided application secret
+```
