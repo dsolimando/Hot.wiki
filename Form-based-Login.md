@@ -2,7 +2,7 @@ Trying to access secured static resources like `html`pages, `JS` scripts, `css` 
 
 ## The `login.html` page
 
-If you wish to use your own login page, just create a `login.html` in the `www` folder. It must contain a HTML `form` like this one.
+If you wish to use your own login page, just create a `login.html` in the `www` folder. It must contain a HTML `<form>` like this one.
 
 ```HTML
 <form action="login" method="POST">
