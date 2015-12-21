@@ -180,3 +180,15 @@ $> hot auth-google -r
 In order to secure access to static resources located in the www folder, simply put a `.secure` empty file in each directory you wish to secure.
 
 Access to these resources through a web browser will redirect the user to either a `login.html` page located in `www` if it exists or to a generated login form.
+
+## Securing REST endpoints
+
+In order to secure your REST endpoints, simply call the `auth()` method from the `get/post/put/delete` methods. Without argument, the endpoint will need the user to be authenticated (either using Form, Basic or OAuth authentication methods). 
+
+You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured backend. In OAuth scenario, no role are associated to the user.
+
+### Groovy example
+rest.post("/rem/modifications").auth('EDITOR', 'PLANNER', 'SYSTEM').then { req ->
+  ...
+}
+```
