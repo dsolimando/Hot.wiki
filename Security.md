@@ -189,7 +189,9 @@ You can optionally pass a list of roles a user need to have in order to access a
 
 ### Groovy example
 ```Groovy
-rest.post("/rem/modifications").auth('EDITOR', 'PLANNER', 'SYSTEM').then { req ->
+rest.post("/article").auth('EDITOR', 'PLANNER', 'SYSTEM').then { req ->
   ...
 }
 ```
+
+In this example, in order to access the `post("/article")` endpoint, the user must be authenticated and have the three mentioned roles.
