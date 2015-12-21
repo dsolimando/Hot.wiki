@@ -14,7 +14,7 @@ If you wish to use your own login page, just create a `login.html` in the `www` 
           <input type="text" name="username" id="login" value="" placeholder="Your login" autofocus>
         </p>
         <p id="password">
-          <label for="password">Mot de passe :</label>
+          <label for="password">Password :</label>
           <input type="password" name="password" id="password" value="" placeholder="Your password">
         </p>
         <p>
