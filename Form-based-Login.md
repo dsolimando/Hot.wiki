@@ -1,3 +1,5 @@
+The Form based authentication is used in the Database and LDAP auth backend scenario. It involves a `login` page where the user enter a `username` and a `password` in order to authenticate. Hot will search for a matching user in the authentication database or in the LDAP server depending of the auth backend added to the project. 
+
 Trying to access secured static resources like `html`pages, `JS` scripts, `css` files, images,... through a web browser will redirect the user to either a login.html page located in `www` if it exists or to a generated login form.
 
 ## The `login.html` page
@@ -22,3 +24,5 @@ If you wish to use your own login page, just create a `login.html` in the `www` 
 ```
 
 You will notice the `login` value for the `<form>` action attribute. 
+
+The username and
