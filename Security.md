@@ -133,3 +133,19 @@ hot auth-twitter -ck <consumer key> -cp <consumer password>
 -ck,--consumer-key <arg>        Twitter provided OAuth consumer key
 -cp,--consumer-password <arg>   Twitter provided OAuth consumer password
 ```
+
+### Google authentication backend
+
+You can add a OAuth2 based Google authentication backend. Your app must be registered on Google and you must have received a client id/secret pair.
+
+The following command will be used to add the Google login based security layer to your app:
+
+```
+hot auth-google -id <client ID> -sec <client secret>
+```
+```
+-id,--client-id <arg>        The client ID you obtained from the Google
+                             Developers Console
+-sec,--client-secret <arg>   The client secret you obtained from the
+                             Developers Console
+```
