@@ -10,5 +10,9 @@ The authentication workflow follows these steps:
 1. Entering your social account credentials on this form and submit.
 1. Come back on the original page with a valid session cookie allowing to access protected static assets and REST services.
 
-** Provider forms links
+## Provider forms links
+
+* Facebook: `/connect/facebook`
+* Twitter:  `/connect/twitter`
+* Google: `/connect/google`
 
