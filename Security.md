@@ -1,4 +1,4 @@
-Hot framework supports security out of the box. You can easily securing your entire app or just some of your REST endpoints.
+Hot framework supports security out of the box. You can easily secure your entire app or just some of your REST endpoints.
 
 Hot allows you to add authentication and authorisations based on multiple backend technologies like:
 
