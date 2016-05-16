@@ -185,7 +185,7 @@ Access to these resources through a web browser will redirect the user to either
 
 In order to secure your REST endpoints, simply call the `auth()` method from the `get/post/put/delete` methods of the [`rest`](https://github.com/dsolimando/Hot/wiki/Writing-RESTful-services#the-showrestobject) object. Without argument, the endpoint will require the user to be authenticated (either using Form, Basic or OAuth authentication methods). 
 
-You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured backend. In OAuth scenario, no role are associated to the user.
+You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured backend. In OAuth scenario, no role is associated to the user.
 
 #### Groovy example
 ```Groovy
