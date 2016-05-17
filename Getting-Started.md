@@ -16,7 +16,7 @@ To create a project just enter the following command
 
     hot create -n myproject
 
-You now have a folder called ``my project``with the following directory structure:
+You now have a folder called ``myproject``with the following directory structure:
 
     +myproject
     |\-www
@@ -26,7 +26,7 @@ to start your app, just tap
 
      hot run
 
-open you preferred web browser and go to ``http://locahost:8080``
+open you favourite web browser and go to ``http://locahost:8080``
 
 ### The ``www`` directory
 
