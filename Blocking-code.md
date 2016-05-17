@@ -1,4 +1,4 @@
-Sometimes you have to call blocking API's from your show (Most of existing API's in the java world are blocking). In that case you can call the `show.blocking(Closure closure)` method.
+Sometimes you have to call blocking APIs from your show (Most of existing APIs in the java world are blocking). In that case you can call the `show.blocking(Closure closure)` method.
 
 This will execute the function in a separated thread pool avoiding the blocking of the show event loop.
 
