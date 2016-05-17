@@ -8,7 +8,7 @@ Hot framework actually supports some relational databases and `mongodb` database
 
 The following relational databases are currently supported:
 
-* [Mysql](https://www.mysql.com/) and all his flavors
+* [Mysql](https://www.mysql.com/) and all its flavours
 * [Postgresql](http://www.postgresql.org/)
 * [Oracle DB](https://www.oracle.com/database/index.html)
 * [DB2](http://www-01.ibm.com/software/data/db2/)
