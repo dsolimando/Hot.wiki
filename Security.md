@@ -1,21 +1,21 @@
 Hot framework supports security out of the box. You can easily secure your entire app or just some of your REST endpoints.
 
-Hot allows you to add authentication and authorisations based on multiple backend technologies like:
+Hot allows you to add authentication and authorisation based on multiple back ends technologies like:
 
 * Database
 * LDAP
 * OAuth (Twitter)
 * OAuth2 (Facebook, Google)
 
-The nice think is that you secure your app the same way independently of the underlying login backend. 
+The nice thing is that you can secure your app the same way independently of the underlying login back end. 
 
 ## Adding security to your project
 
 In order to secure your app, simply use the `hot` CLI.
 
-### Database backend
+### Database back end
 
-The Database backend use a set of tables previously created in one of the datasources defined in your project.
+The Database back end use a set of tables previously created in one of the datasources defined in your project.
 
 The following command will be used to add the DB based security layer to your app:
 
@@ -33,7 +33,7 @@ $> hot auth-db -n <datasource_name> [-u <username>] [-p <password>] [-roles <com
 
 The datasource must be previously defined in your project. You can optionally create a default user via the `username`, `password` and `roles` parameters.
 
-The `users` and `authorities` tables must be created before adding the authentication backend. They will contain users infos and associated roles.
+The `users` and `authorities` tables must be created before adding the authentication back end. They will contain users infos and associated roles.
 
 #### H2 Schema
 ```SQL
@@ -104,9 +104,9 @@ $> hot auth-ldap -url <ldap url> [ -udp <user-dn-patterns> |  -usb <user-search-
                                    users (optional)
 ```
 
-### Facebook Login backend
+### Facebook Login back end
 
-You can add a OAuth2 based Facebook login authentication backend. Your app must be registered on Facebook and you must have received a App Id/App Secret pair.
+You can add a OAuth2 based Facebook login authentication back end. Your app must be registered on Facebook and you must have received a App Id/App Secret pair.
 
 The following command will be used to add the Facebook login based security layer to your app:
 
@@ -118,9 +118,9 @@ $> hot auth-facebook -id <App id> -sec <App secret>
 -sec,--app-secret <arg>   Facebook provided application secret
 ```
 
-### Twitter authentication backend
+### Twitter authentication back end
 
-You can add a OAuth based Twitter authentication backend. Your app must be registered on Twitter and you must have received a consumer key/password pair.
+You can add a OAuth based Twitter authentication back end. Your app must be registered on Twitter and you must have received a consumer key/password pair.
 
 The following command will be used to add the Twitter login based security layer to your app:
 
@@ -132,9 +132,9 @@ $> hot auth-twitter -ck <consumer key> -cp <consumer password>
 -cp,--consumer-password <arg>   Twitter provided OAuth consumer password
 ```
 
-### Google authentication backend
+### Google authentication back end
 
-You can add a OAuth2 based Google authentication backend. Your app must be registered on Google and you must have received a client id/secret pair.
+You can add a OAuth2 based Google authentication back end. Your app must be registered on Google and you must have received a client id/secret pair.
 
 The following command will be used to add the Google login based security layer to your app:
 
@@ -185,7 +185,7 @@ Access to these resources through a web browser will redirect the user to either
 
 In order to secure your REST endpoints, simply call the `auth()` method from the `get/post/put/delete` methods of the [`rest`](https://github.com/dsolimando/Hot/wiki/Writing-RESTful-services#the-showrestobject) object. Without argument, the endpoint will require the user to be authenticated (either using Form, Basic or OAuth authentication methods). 
 
-You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured backend. In OAuth scenario, no role is associated to the user.
+You can optionally pass a list of roles a user need to have in order to access a endpoint. Hot automatically retrieves roles from the database or from the LDAP depending of the configured back end. In OAuth scenario, no role is associated to the user.
 
 #### Groovy example
 ```Groovy
@@ -200,7 +200,7 @@ In this example, in order to access the `post("/article")` endpoint, the user mu
 
 User informations are retrievable through the `user` attribute from the request object when authenticated users access REST endpoints.
 
-Available informations depends of the authentication backend. Database based authentication provides `name`, `password` and `roles` attributes. LDAP based backend provides the roles mentioned above plus the `dn` attribute.
+Available informations depends of the authentication back end. Database based authentication provides `name`, `password` and `roles` attributes. LDAP based backend provides the roles mentioned above plus the `dn` attribute.
 OAuth/OAuth2 auth backend provides a bit more informations. The following attributes are provided:
 
 * `name`          - The name of the user.
