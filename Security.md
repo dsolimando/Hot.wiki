@@ -132,6 +132,14 @@ $> hot auth-twitter -ck <consumer key> -cp <consumer password>
 -cp,--consumer-password <arg>   Twitter provided OAuth consumer password
 ```
 
+Consumer key and consumer password must be previously created from the [Twitter app console](https://apps.twitter.com/app/new)  
+
+Now simply put a login button in the login page of your app:
+
+```HTML
+<a href="auth/twitter"></a>
+``` 
+
 ### Google authentication back end
 
 You can add a OAuth2 based Google authentication back end. Your app must be registered on Google and you must have received a client id/secret pair.
@@ -147,6 +155,16 @@ $> hot auth-google -id <client ID> -sec <client secret>
 -sec,--client-secret <arg>   The client secret you obtained from the
                              Developers Console
 ```
+
+Client ID and client secret must be previously created from the [Google API console](https://console.cloud.google.com/apis/credentials).
+
+The redirect URI must be `http(s):<hostname>[:<port>]/auth/google`
+
+Now simply put a login button in the login page of your app:
+
+```HTML
+<a href="auth/google" type="submit"></a>
+``` 
 
 ## Removing security of your project
 
