@@ -125,7 +125,7 @@ The redirect URI must be `http(s):<hostname>[:<port>]/auth/facebook`
 Now simply put a login button in the login page of your app:
 
 ```HTML
-<a href="auth/google">Connect with Facebook</a>
+<a href="auth/facebook">Connect with Facebook</a>
 ``` 
 
 
