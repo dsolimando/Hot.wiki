@@ -111,12 +111,23 @@ You can add a OAuth2 based Facebook login authentication back end. Your app must
 The following command will be used to add the Facebook login based security layer to your app:
 
 ```
-$> hot auth-facebook -id <App id> -sec <App secret>
+$> hot auth-facebook -id <App ID> -sec <App Secret>
 ```
 ```
 -id,--app-id <arg>        Facebook provided application id
 -sec,--app-secret <arg>   Facebook provided application secret
 ```
+
+App ID and App Secret must be previously created from the [Facebook dev console](https://developers.facebook.com).
+
+The redirect URI must be `http(s):<hostname>[:<port>]/auth/facebook`
+
+Now simply put a login button in the login page of your app:
+
+```HTML
+<a href="auth/google">Connect with Facebook</a>
+``` 
+
 
 ### Twitter authentication back end
 
@@ -134,10 +145,12 @@ $> hot auth-twitter -ck <consumer key> -cp <consumer password>
 
 Consumer key and consumer password must be previously created from the [Twitter app console](https://apps.twitter.com/app/new)  
 
+The redirect URI must be http(s):<hostname>[:<port>]/auth/twitter
+
 Now simply put a login button in the login page of your app:
 
 ```HTML
-<a href="auth/twitter"></a>
+<a href="auth/twitter">Connect with twitter</a>
 ``` 
 
 ### Google authentication back end
@@ -163,7 +176,7 @@ The redirect URI must be `http(s):<hostname>[:<port>]/auth/google`
 Now simply put a login button in the login page of your app:
 
 ```HTML
-<a href="auth/google" type="submit"></a>
+<a href="auth/google">Connect with Google</a>
 ``` 
 
 ## Removing security of your project
