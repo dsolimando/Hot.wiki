@@ -11,7 +11,7 @@
    * [Form based authentication](https://github.com/dsolimando/Hot/wiki/Form-based-Login)
 * [Making HTTP requests](https://github.com/dsolimando/Hot/wiki/HTTP-client)
 * [Hot Promises](https://github.com/dsolimando/Hot/wiki/Promises-in-Hot)
-* [The Event Bus] (https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
+* [The Event Bus](https://github.com/dsolimando/Hot/wiki/The-Event-Bus)
 * [Blocking code](https://github.com/dsolimando/Hot/wiki/Blocking-code)
 * [Scheduled tasks](https://github.com/dsolimando/Hot/wiki/Scheduled-tasks)
 * [WebSockets support](https://github.com/dsolimando/Hot/wiki/Creating-Web-Sockets)
